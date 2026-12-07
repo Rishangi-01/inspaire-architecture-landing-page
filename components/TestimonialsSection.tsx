@@ -95,7 +95,7 @@ export default function TestimonialsSection() {
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true, amount: 0.1 }}
           transition={{ duration: 1 }}
-          className="group relative min-h-[360px] overflow-hidden sm:min-h-[480px] lg:min-h-[627px]"
+          className="group relative min-h-[360px] overflow-hidden sm:min-h-[480px] lg:min-h-[427px]"
         >
           {isHydrated ? (
             <Swiper
@@ -239,52 +239,7 @@ export default function TestimonialsSection() {
           {/* SLIDER PAGINATION */}
           <div className="testimonial-pagination relative z-10 mt-6 flex items-center gap-2" />
 
-          {/* ================================= */}
-          {/* DIVIDER */}
-          {/* ================================= */}
-
-          <div className="my-9 h-[1px] w-full bg-[#e4e5e3] sm:my-10" />
-
-          {/* ================================= */}
-          {/* OVERALL REVIEW RATING */}
-          {/* ================================= */}
-
-          <motion.div
-            initial={{ opacity: 0, y: 25 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-            className="flex flex-wrap items-center gap-x-6 gap-y-4"
-          >
-
-            {/* RATING NUMBER */}
-            <span className="text-[54px] font-bold leading-none tracking-[-2px] text-[#382C26] sm:text-[60px] lg:text-[57px] xl:text-[62px]">
-              {testimonialContent.rating}
-            </span>
-
-            {/* RATING DETAILS */}
-            <div className="flex flex-col gap-2">
-
-              <div className="flex w-fit items-center gap-[3px] bg-[#B69A7A] px-1 py-1">
-                {Array.from({
-                  length: testimonialContent.ratingStars,
-                }).map((_, index) => (
-                  <Star
-                    key={index}
-                    size={13}
-                    fill="white"
-                    stroke="white"
-                  />
-                ))}
-              </div>
-
-              <p className="text-[14px] font-medium text-[#382C26]">
-                {testimonialContent.reviewsLabel}
-              </p>
-
-            </div>
-
-          </motion.div>
+       
 
         </div>
       </div>
