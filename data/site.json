@@ -1,0 +1,3850 @@
+{
+  "Constrix": {
+    "templateComponents": {
+      "template-1": {
+        "shared": {
+          "Header": "ArchexHeader1",
+          "Footer": "ArchexFooter1"
+        },
+        "pages": {
+          "home": {
+            "components": [
+              {
+                "key": "Banner",
+                "component": "ArchexBanner1"
+              },
+              {
+                "key": "Services",
+                "component": "ArchexServices1"
+              },
+              {
+                "key": "About",
+                "component": "ArchexAbout1"
+              },
+              {
+                "key": "WhyChooseUs",
+                "component": "ArchexWhyChooseUs1"
+              },
+              {
+                "key": "Projects",
+                "component": "ArchexProjects1"
+              },
+              {
+                "key": "Process",
+                "component": "ArchexProcess1"
+              },
+              {
+                "key": "Testimonial",
+                "component": "ArchexTestimonial1"
+              },
+              {
+                "key": "Cta",
+                "component": "ArchexCta1"
+              },
+              {
+                "key": "Blog",
+                "component": "ArchexBlog1"
+              }
+            ]
+          },
+          "about-us": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "ArchexPageBanner1"
+              },
+              {
+                "key": "About",
+                "component": "ArchexAbout1"
+              },
+              {
+                "key": "Process",
+                "component": "ArchexProcess1"
+              },
+              {
+                "key": "Cta",
+                "component": "ArchexCta1"
+              },
+              {
+                "key": "WhyChooseUs",
+                "component": "ArchexWhyChooseUs1"
+              }
+            ]
+          },
+          "our-services": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "ArchexPageBanner1"
+              },
+              {
+                "key": "Services",
+                "component": "ArchexServices1"
+              }
+            ]
+          },
+          "service-detail": {
+            "expand": "items",
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "ArchexPageBanner1"
+              },
+              {
+                "key": "ServiceDetail",
+                "component": "ArchexServiceDetail1"
+              }
+            ]
+          },
+          "our-projects": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "ArchexPageBanner1"
+              },
+              {
+                "key": "Projects",
+                "component": "ArchexProjects1"
+              }
+            ]
+          },
+          "blog": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "ArchexPageBanner1"
+              },
+              {
+                "key": "Blog",
+                "component": "ArchexBlog1"
+              }
+            ]
+          },
+          "blog-detail": {
+            "expand": "items",
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "ArchexPageBanner1"
+              },
+              {
+                "key": "BlogDetail",
+                "component": "ArchexBlogDetail1"
+              }
+            ]
+          },
+          "contact-us": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "ArchexPageBanner1"
+              },
+              {
+                "key": "ContactDetails",
+                "component": "ArchexContact1"
+              }
+            ]
+          },
+          "faq": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "ArchexPageBanner1"
+              },
+              {
+                "key": "FAQ",
+                "component": "ArchexFAQ1"
+              }
+            ]
+          },
+          "terms-and-conditions": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "ArchexPageBanner1"
+              },
+              {
+                "key": "Terms",
+                "component": "ArchexTerms1"
+              }
+            ]
+          },
+          "privacy-policy": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "ArchexPageBanner1"
+              },
+              {
+                "key": "LegalContent",
+                "component": "ArchexPrivacyPolicy1"
+              }
+            ]
+          },
+          "sitemap": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "ArchexPageBanner1"
+              },
+              {
+                "key": "SitemapLinks",
+                "component": "ArchexSitemap1"
+              }
+            ]
+          },
+          "testimonials": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "ArchexPageBanner1"
+              },
+              {
+                "key": "Testimonial",
+                "component": "ArchexTestimonial1"
+              }
+            ]
+          },
+          "get-a-quote": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "ArchexPageBanner1"
+              },
+              {
+                "key": "Quote",
+                "component": "ArchexQuote1"
+              }
+            ]
+          },
+          "not-found": {
+            "components": [
+              {
+                "key": "NotFound",
+                "component": "ArchexNotFound1"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "sections": {
+      "Header": {
+        "variants": {
+          "ConstrixHeader1": {
+            "site": {
+              "name": "Archex",
+              "title": "Archex Architecture",
+              "description": "Architecture and interior design solutions for residential and commercial spaces.",
+              "logo": "/images/logo.webp",
+              "logoWhite": "/images/logo-white.webp",
+              "bannerImage": "/images/banner.webp",
+              "contact": {
+                "phone": "+1 00000000000",
+                "email": "info@XYZ.com",
+                "address": ["742 Evergreen Terrace,", "62704, United States"]
+              }
+            },
+            "header": {
+              "callLabel": "Call Us Now",
+              "emailLabel": "Email Us",
+              "button": {
+                "label": "Request a Quote",
+                "href": "/get-a-quote"
+              }
+            },
+            "nav": [
+              {
+                "label": "Home",
+                "href": "#"
+              },
+              {
+                "label": "About",
+                "href": "#about-us"
+              },
+              {
+                "label": "Projects",
+                "href": "#projects"
+              },
+              {
+                "label": "Services",
+                "href": "#services",
+                "dropdown": true
+              },
+              {
+                "label": "Our Team",
+                "href": "#our-team"
+              },
+              {
+                "label": "Testimonials",
+                "href": "#testimonials"
+              },
+              {
+                "label": "FAQs",
+                "href": "#faqs"
+              }
+            ]
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "ConstrixFooter1": {
+            "text": "Archex Architecture creates thoughtful residential and commercial spaces through creative, functional interior design.",
+            "quickLinksTitle": "Quick Links",
+            "quickLinks": [
+              {
+                "label": "Home",
+                "href": "/"
+              },
+              {
+                "label": "About Us",
+                "href": "/about-us"
+              },
+              {
+                "label": "Our Team",
+                "href": "/our-team"
+              },
+              {
+                "label": "Testimonials",
+                "href": "/testimonials"
+              },
+              {
+                "label": "Services",
+                "href": "/services"
+              },
+              {
+                "label": "Projects",
+                "href": "/projects"
+              },
+              {
+                "label": "Blog",
+                "href": "/blog"
+              },
+              {
+                "label": "Contact Us",
+                "href": "/contact"
+              }
+            ],
+            "servicesTitle": "Our Services",
+            "supportLinks": [
+              {
+                "label": "FAQs",
+                "href": "/faq"
+              },
+              {
+                "label": "Privacy Policy",
+                "href": "/privacy-policy",
+                "legal": true
+              },
+              {
+                "label": "Terms & Conditions",
+                "href": "/terms-and-conditions",
+                "legal": true
+              },
+              {
+                "label": "Career",
+                "href": "/contact"
+              },
+              {
+                "label": "Sitemap",
+                "href": "/sitemap",
+                "legal": true
+              }
+            ],
+            "contactTitle": "Get In Touch",
+            "copyright": "Copyright © 2026. All Rights Reserved. Powered By ",
+            "designBy": "Lestow.",
+            "socials": [
+              {
+                "icon": "facebook",
+                "label": "Facebook",
+                "href": "https://www.facebook.com/"
+              },
+              {
+                "icon": "instagram",
+                "label": "Instagram",
+                "href": "https://www.instagram.com/"
+              },
+              {
+                "icon": "linkedin",
+                "label": "LinkedIn",
+                "href": "https://www.linkedin.com/"
+              },
+              {
+                "icon": "youtube",
+                "label": "YouTube",
+                "href": "https://www.youtube.com/"
+              }
+            ]
+          }
+        }
+      },
+      "Banner": {
+        "variants": {
+          "ConstrixBanner1": {
+            "slides": [
+              {
+                "label": "DISCOVER ARCHEX",
+                "titleTop": "CREATIVE",
+                "titleBottom": "UNIQUE DESIGN",
+                "text": "Architecture viverra tristique justo duis vitaen damin neque nivam aestan the miss fermen.",
+                "image": "/images/hero1.webp"
+              },
+              {
+                "label": "MODERN ARCHITECTURE",
+                "titleTop": "INSPIRED",
+                "titleBottom": "BY NATURE",
+                "text": "Creating timeless architectural spaces with elegant details and extraordinary experiences.",
+                "image": "/images/hero2.webp"
+              },
+              {
+                "label": "DESIGN YOUR DREAM",
+                "titleTop": "BEAUTIFUL",
+                "titleBottom": "LIVING SPACES",
+                "text": "We transform creative visions into exceptional spaces through innovative architectural design.",
+                "image": "/images/hero3.webp"
+              }
+            ],
+            "primaryButton": {
+              "label": "Our Services",
+              "href": "/our-services"
+            },
+            "secondaryButton": {
+              "label": "View Projects",
+              "href": "/our-projects"
+            },
+            "features": [
+              {
+                "icon": "home",
+                "title": "Residential",
+                "text": "Construction"
+              },
+              {
+                "icon": "building",
+                "title": "Commercial",
+                "text": "Construction"
+              },
+              {
+                "icon": "factory",
+                "title": "Industrial",
+                "text": "Construction"
+              },
+              {
+                "icon": "bridge",
+                "title": "Infrastructure",
+                "text": "Development"
+              }
+            ]
+          }
+        }
+      },
+      "PageBanner": {
+        "variants": {
+          "ConstrixPageBanner1": {
+            "homeLabel": "Home",
+            "pages": {
+              "aboutUs": {
+                "title": "About Us"
+              },
+              "ourServices": {
+                "title": "Our Services"
+              },
+              "serviceDetail": {
+                "title": "Services Details"
+              },
+              "ourProjects": {
+                "title": "Our Projects"
+              },
+              "blog": {
+                "title": "Blog"
+              },
+              "blogDetail": {
+                "title": "Blogs Detail"
+              },
+              "contactUs": {
+                "title": "Contact Us"
+              },
+              "getAQuote": {
+                "title": "Get a Quote"
+              },
+              "testimonials": {
+                "title": "Testimonials"
+              }
+            }
+          }
+        }
+      },
+      "About": {
+        "variants": {
+          "ConstrixAbout1": {
+            "label": "About Us",
+            "titleTop": "Our passion for design,",
+            "titleBottom": "your",
+            "highlight": "vision realized",
+            "text": "Our dedicated team of designers works closely with you to understand your vision and bring it to life with thoughtful attention to detail. Whether it is transforming a single room or an entire home.",
+            "points": [
+              "creative expertise",
+              "client-centered approach",
+              "15+ years of experience",
+              "thoughtful attention to detail"
+            ],
+            "moreText": "At Archex, we are committed to delivering high-quality construction\nand infrastructure solutions that create lasting value. With a strong\nfocus on safety, innovation and excellence, we turn ideas into\nwell-built realities for a stronger, more sustainable future.",
+            "button": {
+              "label": "Read More",
+              "href": "/about-us"
+            },
+            "imageLeft": "/images/about-1.webp",
+            "imageRight": "/images/about-2.webp",
+            "badgeValue": "15+",
+            "badgeText": "Years Of Experience",
+            "imageLeftAlt": "Building under construction",
+            "imageRightAlt": "Construction worker on site"
+          }
+        }
+      },
+      "Services": {
+        "variants": {
+          "ConstrixServices1": {
+            "label": "Our Services",
+            "titleTop": "Innovative design services",
+            "titleBottom": "for",
+            "highlight": "every need",
+            "text": "We offer a range of bespoke interior design services tailored to your unique needs. From concept development to final installation.",
+            "items": [
+              {
+                "slug": "residential-construction",
+                "title": "Residential Interior Design",
+                "icon": "home",
+                "text": "We create personalized living spaces that reflect your style and functional needs.",
+                "image": "/images/service-1.webp",
+                "showInGrid": true,
+                "showInMenu": true,
+                "showInNav": true,
+                "showInFooter": true,
+                "detail": {
+                  "titleTop": "Building Homes",
+                  "titleBottom": "For",
+                  "highlight": "A Better Tomorrow",
+                  "text": "Our residential construction services are designed to turn your vision into\nbeautiful and functional homes. From initial planning and design to final\nconstruction, we handle every detail with precision, quality materials and\nskilled craftsmanship. Whether it's a modern villa, a family home or a custom\nresidence, we create spaces that are comfortable, durable and built for the future.",
+                  "image": "/images/service-detail.webp"
+                }
+              },
+              {
+                "slug": "commercial-construction",
+                "title": "Commercial Interior Design",
+                "icon": "building",
+                "text": "Enhancing business environments with professional, functional, and aesthetic appeal.",
+                "image": "/images/service-2.webp",
+                "showInGrid": true,
+                "showInMenu": true,
+                "showInNav": true,
+                "showInFooter": true,
+                "detail": {
+                  "titleTop": "Building Spaces",
+                  "titleBottom": "For",
+                  "highlight": "Modern Businesses",
+                  "text": "Our commercial construction services deliver offices, retail spaces, showrooms and business complexes that are built to perform. From planning and approvals to construction and handover, we manage every stage with precision, quality materials and strict timelines so your business can move in with confidence.",
+                  "image": "/images/project-tower.webp"
+                }
+              },
+              {
+                "slug": "industrial-construction",
+                "title": "Furniture And Decor Selection",
+                "icon": "factory",
+                "text": "Our experts help you choose the perfect furniture and decor to complement your style.",
+                "image": "/images/service-3.webp",
+                "showInGrid": true,
+                "showInMenu": true,
+                "showInNav": true,
+                "showInFooter": true,
+                "detail": {
+                  "titleTop": "Building Facilities",
+                  "titleBottom": "For",
+                  "highlight": "Efficiency And Growth",
+                  "text": "Our industrial construction services cover factories, warehouses and production facilities engineered for efficiency, safety and long-term growth. We combine strong structural engineering with practical layouts and durable materials to deliver facilities that keep your operations running smoothly.",
+                  "image": "/images/project-industrial.webp"
+                }
+              },
+              {
+                "slug": "infrastructure-development",
+                "title": "Infrastructure Development",
+                "icon": "bridge",
+                "text": "Roads, bridges, flyovers and\ncivil infrastructure for stronger\ncommunities.",
+                "image": "/images/service-infrastructure.webp",
+                "showInGrid": true,
+                "showInMenu": true,
+                "showInNav": true,
+                "showInFooter": true,
+                "detail": {
+                  "titleTop": "Building Infrastructure",
+                  "titleBottom": "For",
+                  "highlight": "Stronger Communities",
+                  "text": "Our infrastructure development services include roads, bridges, flyovers and civil works that connect people and power growth. With experienced engineers, modern equipment and strict quality control, we deliver infrastructure that is safe, durable and built to serve communities for decades.",
+                  "image": "/images/project-highway.webp"
+                }
+              },
+              {
+                "slug": "renovation-remodeling",
+                "title": "Renovation & Remodeling",
+                "icon": "tools",
+                "text": "Transforming existing spaces\nwith innovative renovation\nand remodeling solutions.",
+                "image": "/images/service-renovation.webp",
+                "showInGrid": true,
+                "showInMenu": true,
+                "showInNav": true,
+                "showInFooter": true,
+                "detail": {
+                  "titleTop": "Transforming Spaces",
+                  "titleBottom": "For",
+                  "highlight": "A Fresh Start",
+                  "text": "Our renovation and remodeling services breathe new life into existing homes and commercial spaces. From structural upgrades to complete interior makeovers, we plan carefully, work cleanly and deliver results that improve comfort, functionality and value.",
+                  "image": "/images/service-detail.webp"
+                }
+              },
+              {
+                "slug": "architecture-design",
+                "title": "Architecture & Design",
+                "icon": "drafting",
+                "text": "Creative architectural design,\nplanning and 3D visualization\nfor innovative spaces.",
+                "image": "/images/service-architecture.webp",
+                "showInGrid": true,
+                "showInMenu": false,
+                "showInNav": true,
+                "showInFooter": true,
+                "detail": {
+                  "titleTop": "Designing Spaces",
+                  "titleBottom": "For",
+                  "highlight": "Inspired Living",
+                  "text": "Our architecture and design team turns ideas into practical, beautiful plans. With creative concepts, detailed drawings and 3D visualization, we help you see your project before it is built and make confident decisions at every step.",
+                  "image": "/images/service-detail.webp"
+                }
+              },
+              {
+                "slug": "interior-fit-out",
+                "title": "Interior Fit-Out",
+                "icon": "sofa",
+                "text": "Complete interior fit-out\nsolutions for residential\nand commercial spaces.",
+                "image": "/images/service-interior.webp",
+                "showInGrid": true,
+                "showInMenu": false,
+                "showInNav": true,
+                "showInFooter": true,
+                "detail": {
+                  "titleTop": "Crafting Interiors",
+                  "titleBottom": "For",
+                  "highlight": "Everyday Comfort",
+                  "text": "Our interior fit-out services deliver complete, ready-to-use spaces for homes and businesses. From partitions, ceilings and flooring to lighting, joinery and finishes, we manage every trade to create interiors that look great and work even better.",
+                  "image": "/images/service-detail.webp"
+                }
+              },
+              {
+                "slug": "civil-engineering-works",
+                "title": "Civil Engineering Works",
+                "icon": "bricks",
+                "text": "Structural and general civil\nconstruction with high engineering\nstandards.",
+                "image": "/images/service-civil.webp",
+                "showInGrid": true,
+                "showInMenu": false,
+                "showInNav": true,
+                "showInFooter": true,
+                "detail": {
+                  "titleTop": "Engineering Structures",
+                  "titleBottom": "For",
+                  "highlight": "Lasting Strength",
+                  "text": "Our civil engineering works cover foundations, structural frames and general civil construction delivered to high engineering standards. We focus on sound design, quality materials and careful execution so every structure stands strong for years to come.",
+                  "image": "/images/project-industrial.webp"
+                }
+              },
+              {
+                "slug": "project-management",
+                "title": "Project Management",
+                "icon": "planning",
+                "text": "End-to-end project management\nthat keeps your build on time\nand within budget.",
+                "image": "/images/service-commercial.webp",
+                "showInGrid": true,
+                "showInMenu": true,
+                "showInNav": false,
+                "showInFooter": false,
+                "detail": {
+                  "titleTop": "Managing Projects",
+                  "titleBottom": "For",
+                  "highlight": "On-Time Delivery",
+                  "text": "Our project management services keep every part of your build moving in the right direction. We coordinate planning, budgets, contractors, quality checks and timelines so your project is delivered smoothly, transparently and without surprises.",
+                  "image": "/images/project-tower.webp"
+                }
+              },
+              {
+                "slug": "building-maintenance",
+                "title": "Building Maintenance",
+                "icon": "gear",
+                "text": "Scheduled upkeep, repairs and\ninspections that keep your\nproperty safe and in top shape.",
+                "image": "/images/service-renovation.webp",
+                "showInGrid": true,
+                "showInMenu": false,
+                "showInNav": false,
+                "showInFooter": false,
+                "detail": {
+                  "titleTop": "Maintaining Buildings",
+                  "titleBottom": "For",
+                  "highlight": "Lasting Value",
+                  "text": "Our building maintenance services keep homes, offices and facilities safe, efficient and looking their best. From routine inspections and preventive upkeep to repairs and upgrades, we take care of your property so small issues never turn into costly problems.",
+                  "image": "/images/service-detail.webp"
+                }
+              }
+            ],
+            "detail": {
+              "overviewLabel": "Service Overview",
+              "featuresLabel": "Key Features",
+              "featuresTitleTop": "What's Included",
+              "featuresTitleBottom": "in Our",
+              "features": [
+                {
+                  "icon": "home",
+                  "title": "Custom Home Design",
+                  "text": "Tailored designs to match\nyour lifestyle and needs."
+                },
+                {
+                  "icon": "gear",
+                  "title": "End-to-End Management",
+                  "text": "From planning and approvals\nto final handover."
+                },
+                {
+                  "icon": "gear",
+                  "title": "Quality Materials",
+                  "text": "We use premium and\nlong-lasting materials."
+                },
+                {
+                  "icon": "shield",
+                  "title": "On-Time Delivery",
+                  "text": "Committed to project timelines."
+                },
+                {
+                  "icon": "users",
+                  "title": "Skilled Workforce",
+                  "text": "Experienced professionals\nensure top-quality construction."
+                },
+                {
+                  "icon": "leaf",
+                  "title": "Sustainable Solutions",
+                  "text": "Energy-efficient and eco-friendly\nconstruction practices."
+                }
+              ],
+              "sidebarTitle": "Our Services",
+              "help": {
+                "title": "Need Help?",
+                "text": "Have questions about this service?\nOur team is here to help.",
+                "button": {
+                  "label": "Contact Us",
+                  "href": "/contact"
+                }
+              },
+              "band": {
+                "label": "Modern Homes",
+                "titleTop": "Built For",
+                "highlight": "Modern Living",
+                "text": "We focus on quality, functionality\nand design to create homes that\nbring comfort, style and value for\nyears to come.",
+                "image": "/images/modern-living.webp",
+                "button": {
+                  "label": "Get a Quote",
+                  "href": "/get-a-quote"
+                },
+                "imageAlt": "Modern living room interior"
+              }
+            },
+            "button": {
+              "label": "View All",
+              "href": "/our-services"
+            }
+          }
+        }
+      },
+      "WhyChooseUs": {
+        "variants": {
+          "ConstrixWhyChooseUs1": {
+            "label": "Why Choose Us",
+            "titleTop": "Construction & Engineering",
+            "highlight": "Real",
+            "titleBottom": "Solutions.",
+            "text": "We deliver innovative, reliable and cost-effective construction solutions\nbacked by experience, quality and a client-first approach.",
+            "image": "/images/why-choose.webp",
+            "points": [
+              {
+                "title": "Experienced Team",
+                "text": "Skilled professionals with proven expertise."
+              },
+              {
+                "title": "Quality Assurance",
+                "text": "Superior quality at every stage of construction."
+              },
+              {
+                "title": "On-Time Delivery",
+                "text": "Committed to project timelines with efficient planning."
+              },
+              {
+                "title": "End-to-End Support",
+                "text": "From planning to project handover, we're with you at every step."
+              }
+            ],
+            "imageAlt": "Engineer reviewing plans on a construction site"
+          }
+        }
+      },
+      "Projects": {
+        "variants": {
+          "ConstrixProjects1": {
+            "label": "Our Projects",
+            "title": "Featured Construction",
+            "highlight": "Projects",
+            "watermark": "Projects",
+            "allLabel": "All",
+            "categories": [
+              "Residential",
+              "Commercial",
+              "Industrial",
+              "Infrastructure"
+            ],
+            "items": [
+              {
+                "title": "Modern Villa Residence",
+                "category": "Residential",
+                "image": "/images/project-villa.webp"
+              },
+              {
+                "title": "Skyline Residences",
+                "category": "Residential",
+                "image": "/images/service-residential.webp"
+              },
+              {
+                "title": "Corporate Headquarters",
+                "category": "Commercial",
+                "image": "/images/project-tower.webp"
+              },
+              {
+                "title": "Retail Plaza Complex",
+                "category": "Commercial",
+                "image": "/images/service-commercial.webp"
+              },
+              {
+                "title": "Manufacturing Plant Upgrade",
+                "category": "Industrial",
+                "image": "/images/project-industrial.webp"
+              },
+              {
+                "title": "Logistics Distribution Hub",
+                "category": "Industrial",
+                "image": "/images/service-industrial.webp"
+              },
+              {
+                "title": "Metro Corridor Expansion",
+                "category": "Infrastructure",
+                "image": "/images/project-highway.webp"
+              },
+              {
+                "title": "Bridge & Drainage Works",
+                "category": "Infrastructure",
+                "image": "/images/service-infrastructure.webp"
+              },
+              {
+                "title": "Lakeside Family Homes",
+                "category": "Residential",
+                "image": "/images/project-lakeside.webp"
+              },
+              {
+                "title": "Downtown Business Center",
+                "category": "Commercial",
+                "image": "/images/project-downtown.webp"
+              }
+            ],
+            "button": {
+              "label": "View All",
+              "href": "/our-projects"
+            }
+          }
+        }
+      },
+      "Process": {
+        "variants": {
+          "ConstrixProcess1": {
+            "label": "Our Work Process",
+            "title": "How Archex",
+            "highlight": "Works",
+            "text": "We follow a structured and transparent process to ensure every project is delivered\nwith quality, efficiency and complete client satisfaction.",
+            "steps": [
+              {
+                "icon": "planning",
+                "title": "Project Planning",
+                "text": "Understanding your requirements\nand creating a detailed plan for\nsuccessful execution.",
+                "image": "/images/step-planning.webp"
+              },
+              {
+                "icon": "monitor",
+                "title": "Design & Development",
+                "text": "Turning concepts into practical\ndesigns with innovation and\ntechnical expertise.",
+                "image": "/images/step-design.webp"
+              },
+              {
+                "icon": "hardhat",
+                "title": "Construction & Execution",
+                "text": "Our skilled team brings the\ndesign to life with precision,\nquality and safety.",
+                "image": "/images/step-construction.webp"
+              },
+              {
+                "icon": "award",
+                "title": "Completion & Handover",
+                "text": "Quality checks, final inspections\nand on-time handover for\nyour complete satisfaction.",
+                "image": "/images/step-handover.webp"
+              }
+            ]
+          }
+        }
+      },
+      "Testimonial": {
+        "variants": {
+          "ConstrixTestimonial1": {
+            "home": {
+              "label": "Testimonials",
+              "title": "What Our",
+              "highlight": "Clients Say",
+              "sideText": "Testimonials",
+              "backgroundImage": "/images/testimonial-site.webp",
+              "items": [
+                {
+                  "name": "Arlene McCoy",
+                  "role": "Co Founder",
+                  "image": "/images/client-rohit.webp",
+                  "quote": "I could not be happier with the transformation of my home! From our very first consultation, the team took the time to understand my vision and preferences."
+                },
+                {
+                  "name": "Leslie Alexander",
+                  "role": "Business Owner",
+                  "image": "/images/about-worker.webp",
+                  "quote": "An absolutely wonderful experience! Their creativity, attention to detail, and professionalism transformed our space into something truly special."
+                },
+                {
+                  "name": "Cody Fisher",
+                  "role": "Homeowner",
+                  "image": "/images/recent-company.webp",
+                  "quote": "The entire design process was seamless. The team understood exactly what we wanted and delivered a beautiful interior beyond our expectations."
+                }
+              ]
+            },
+            "page": {
+              "label": "Testimonials",
+              "title": "What Our",
+              "highlight": "Clients Say",
+              "text": "Our clients trust us for our quality, commitment and ability to deliver projects\nthat exceed their expectations. Here's what they have to say about working with Archex.",
+              "items": [
+                {
+                  "name": "Rohit Sharma",
+                  "role": "Homeowner",
+                  "rating": 5,
+                  "quote": "Archex delivered our dream home with\nexceptional quality and professionalism. The entire\nteam was supportive, transparent and completed\nthe project on time. We couldn't be happier with\nthe result."
+                },
+                {
+                  "name": "Priya Mehta",
+                  "role": "Business Owner",
+                  "rating": 5,
+                  "quote": "We partnered with Archex for our commercial\nbuilding, and the experience was outstanding.\nTheir attention to detail, planning and execution\nwere top-notch. The team maintained clear\ncommunication throughout the process."
+                },
+                {
+                  "name": "Amit Verma",
+                  "role": "Property Investor",
+                  "rating": 5,
+                  "quote": "From design to handover, the Archex team made\nthe entire process seamless. Their expertise and\ncommitment to quality really show in the final\nresult. I highly recommend them for anyone\nlooking for a reliable construction partner."
+                },
+                {
+                  "name": "Karan Malhotra",
+                  "role": "Restaurant Owner",
+                  "rating": 5,
+                  "quote": "Professional, reliable and highly skilled team.\nArchex understood our requirements perfectly\nand delivered a space that fits our needs and\nbrand image. Their work quality and project\nmanagement are truly impressive."
+                },
+                {
+                  "name": "Neha Kapoor",
+                  "role": "Homeowner",
+                  "rating": 5,
+                  "quote": "We are extremely satisfied with the quality of work\nand the timely delivery. Archex turns ideas into\nreality with great precision and professionalism.\nTheir team is knowledgeable, responsive and\neasy to work with."
+                },
+                {
+                  "name": "Vikram Singh",
+                  "role": "Industrial Client",
+                  "rating": 5,
+                  "quote": "Archex exceeded our expectations with their\ninnovative solutions and high-quality construction.\nThe communication throughout the project was\nexcellent, and the team ensured everything was\ncompleted on schedule."
+                }
+              ]
+            }
+          }
+        }
+      },
+      "Cta": {
+        "variants": {
+          "ConstrixCta1": {
+            "label": "Let's Build Together",
+            "titleTop": "Ready to Start",
+            "highlight": "Your Next Project?",
+            "text": "Whether it's residential, commercial or industrial, Archex is here to\nturn your vision into reality with trusted expertise and quality execution.",
+            "image": "/images/cta.webp",
+            "button": {
+              "label": "Contact Us",
+              "href": "/contact"
+            }
+          }
+        }
+      },
+      "Blog": {
+        "variants": {
+          "ConstrixBlog1": {
+            "label": "Our Latest Blogs",
+            "title": "News &",
+            "highlight": "Insights",
+            "text": "Stay updated with the latest trends, tips and insights from the construction industry\nto help you make informed decisions.",
+            "button": {
+              "label": "View All Blogs",
+              "href": "/blog"
+            },
+            "readMore": "Read More",
+            "posts": [
+              {
+                "slug": "essential-steps-for-a-successful-construction-project",
+                "day": "15",
+                "monthYear": "Mar 2026",
+                "category": "Construction Tips",
+                "title": "Essential Steps for a Successful\nConstruction Project",
+                "text": "A well-planned construction project saves time, reduces\ncosts and ensures better quality outcomes. Here are\nsome key steps to keep in mind...",
+                "image": "/images/blog-steps.webp"
+              },
+              {
+                "slug": "top-modern-construction-design-trends-in-2026",
+                "day": "22",
+                "monthYear": "Mar 2026",
+                "category": "Design Ideas",
+                "title": "Top Modern Construction\nDesign Trends in 2026",
+                "text": "Discover the latest design trends that are shaping the\nfuture of residential, commercial and industrial\nconstruction projects...",
+                "image": "/images/blog-trends.webp"
+              },
+              {
+                "slug": "how-to-manage-construction-costs-effectively",
+                "day": "28",
+                "monthYear": "Mar 2026",
+                "category": "Industry Insights",
+                "title": "How to Manage Construction\nCosts Effectively",
+                "text": "Learn practical tips and strategies to control\nconstruction costs without compromising on quality\nand timelines...",
+                "image": "/images/blog-costs.webp"
+              },
+              {
+                "slug": "choosing-the-right-materials-for-durable-buildings",
+                "day": "09",
+                "monthYear": "Apr 2026",
+                "category": "Material Guide",
+                "title": "Choosing the Right Materials\nfor Durable Buildings",
+                "text": "The longevity of any structure depends heavily on the\nmaterials selected. Learn how to balance quality, cost\nand sustainability for long-term performance...",
+                "image": "/images/service-civil.webp"
+              },
+              {
+                "slug": "sustainable-design-practices-for-modern-buildings",
+                "day": "14",
+                "monthYear": "Apr 2026",
+                "category": "Sustainability",
+                "title": "Sustainable Design Practices\nfor Modern Buildings",
+                "text": "Sustainability is becoming a core requirement in modern\nconstruction. Explore design choices that reduce waste\nand improve efficiency...",
+                "image": "/images/blog-sustainable.webp"
+              },
+              {
+                "slug": "how-to-streamline-project-planning-and-delivery",
+                "day": "21",
+                "monthYear": "Apr 2026",
+                "category": "Project Management",
+                "title": "How to Streamline Project\nPlanning and Delivery",
+                "text": "Strong planning and communication can keep projects on\ntrack. Discover practical steps to improve scheduling,\ncoordination and execution...",
+                "image": "/images/step-planning.webp"
+              },
+              {
+                "slug": "safety-first-practices-on-construction-sites",
+                "day": "03",
+                "monthYear": "May 2026",
+                "category": "Site Safety",
+                "title": "Safety-First Practices\nfor Construction Sites",
+                "text": "A safe job site protects workers, reduces delays and\nbuilds trust with clients. Learn the most effective safety\nmeasures to implement on site...",
+                "image": "/images/blog-safety.webp"
+              },
+              {
+                "slug": "commercial-space-design-that-drives-business-growth",
+                "day": "11",
+                "monthYear": "May 2026",
+                "category": "Business Growth",
+                "title": "Commercial Space Design\nThat Drives Business Growth",
+                "text": "A well-designed commercial space improves customer\nexperience and operational efficiency. Explore design\nchoices that support long-term growth...",
+                "image": "/images/service-interior.webp"
+              }
+            ],
+            "detail": {
+              "image": "/images/blog-detail.webp",
+              "introTitle": "Introduction",
+              "intro": "Building a home is one of the most important investments of your life. A well-planned residential\nconstruction project not only gives you a beautiful living space but also ensures long-term durability,\ncomfort, and value. From initial planning to final handover, every step plays a crucial role in achieving\na successful outcome.",
+              "steps": [
+                {
+                  "title": "Define Your Requirements",
+                  "text": "Start by identifying your needs, lifestyle and budget. Consider the size of the home, number\nof rooms, design preferences and future requirements. A clear vision helps in better\nplanning and avoids changes during construction."
+                },
+                {
+                  "title": "Choose the Right Location",
+                  "text": "The location of your home affects convenience, connectivity and long-term value. Evaluate\nfactors like accessibility, nearby amenities, environment and future development in the area\nbefore finalising the site."
+                },
+                {
+                  "title": "Work with Experienced Professionals",
+                  "text": "Partnering with a trusted construction company ensures expert guidance, quality materials\nand efficient project management. Experienced professionals help you avoid common\npitfalls and ensure your project is completed on time and within budget."
+                },
+                {
+                  "title": "Focus on Quality and Sustainability",
+                  "text": "Use high-quality materials and modern construction practices to ensure durability and\nsafety. Incorporating energy-efficient solutions not only reduces long-term costs but also\ncreates a more comfortable and eco-friendly home."
+                }
+              ],
+              "conclusionTitle": "Conclusion",
+              "conclusion": "A successful residential construction project is the result of careful planning, the right team, quality\nmaterials and a focus on long-term value. With the right approach, you can create a home that perfectly\nmatches your lifestyle and stands the test of time.",
+              "recentTitle": "Recent Posts",
+              "help": {
+                "titleTop": "Need Expert",
+                "titleMiddle": "Advice For Your",
+                "highlight": "Next Project?",
+                "text": "Our team is here to guide you with\nthe best solutions.",
+                "image": "/images/cta.webp",
+                "button": {
+                  "label": "Contact Us",
+                  "href": "/contact"
+                }
+              }
+            }
+          }
+        }
+      },
+      "Contact": {
+        "variants": {
+          "ConstrixContact1": {
+            "cards": [
+              {
+                "icon": "phoneFill",
+                "title": "Call Us",
+                "source": "phone"
+              },
+              {
+                "icon": "mail",
+                "title": "Email Us",
+                "source": "email"
+              },
+              {
+                "icon": "pinFill",
+                "title": "Visit Our Office",
+                "source": "address"
+              }
+            ],
+            "form": {
+              "label": "Send Us a Message",
+              "title": "Get In",
+              "highlight": "Touch",
+              "text": "Fill out the form below and our team will get back to you shortly.",
+              "nameLabel": "Full Name",
+              "namePlaceholder": "Enter your full name",
+              "emailLabel": "Email Address",
+              "emailPlaceholder": "Enter your email",
+              "phoneLabel": "Phone Number",
+              "phonePlaceholder": "Enter your phone number",
+              "subjectLabel": "Subject",
+              "subjectPlaceholder": "Select subject",
+              "subjects": [
+                "General Enquiry",
+                "Residential Project",
+                "Commercial Project",
+                "Industrial Project",
+                "Careers"
+              ],
+              "messageLabel": "Message",
+              "messagePlaceholder": "Tell us about your project or query...",
+              "button": "Send Message",
+              "success": "Thank you! Your message has been received. Our team will get back to you shortly."
+            },
+            "location": {
+              "label": "Our Location",
+              "title": "Find Us",
+              "highlight": "Here",
+              "text": "Visit our office or find us on the map. We're always happy to\nmeet and discuss your construction needs.",
+              "offices": [
+                {
+                  "title": "Head Office",
+                  "source": "address"
+                }
+              ],
+              "mapTitle": "Office location map"
+            }
+          }
+        }
+      },
+      "Quote": {
+        "variants": {
+          "ConstrixQuote1": {
+            "label": "Request a Quote",
+            "titleTop": "Let's Build",
+            "highlight": "Your Vision",
+            "titleBottom": "Together",
+            "text": "Whether it's a residential, commercial or industrial project, our team\nis here to provide you with a detailed and transparent quote tailored\nto your requirements.",
+            "features": [
+              {
+                "icon": "file",
+                "title": "Custom Solutions",
+                "text": "Quotes tailored to your project needs."
+              },
+              {
+                "icon": "gear",
+                "title": "Transparent Pricing",
+                "text": "Clear and detailed cost breakdown."
+              },
+              {
+                "icon": "usersFill",
+                "title": "Expert Consultation",
+                "text": "Get guidance from our experienced team."
+              },
+              {
+                "icon": "clock",
+                "title": "Quick Response",
+                "text": "We get back to you within 24 hours."
+              }
+            ],
+            "form": {
+              "label": "Get a Free Quote",
+              "title": "Project",
+              "highlight": "Details",
+              "text": "Fill out the form below and our team will get in touch with you soon.",
+              "nameLabel": "Full Name",
+              "namePlaceholder": "Enter your name",
+              "emailLabel": "Email Address",
+              "emailPlaceholder": "Enter your email",
+              "phoneLabel": "Phone Number",
+              "phonePlaceholder": "Enter your phone number",
+              "typeLabel": "Project Type",
+              "typePlaceholder": "Select project type",
+              "types": [
+                "Residential",
+                "Commercial",
+                "Industrial",
+                "Infrastructure",
+                "Renovation & Remodeling"
+              ],
+              "locationLabel": "Project Location",
+              "locationPlaceholder": "Enter project location",
+              "detailsLabel": "Project Details",
+              "detailsPlaceholder": "Tell us about your project (e.g. size, requirements, timeline, etc.)",
+              "button": "Submit Request",
+              "success": "Thank you! Your request has been received. Our team will get in touch with you soon."
+            },
+            "benefits": [
+              {
+                "icon": "coins",
+                "title": "No Hidden Costs",
+                "lines": ["Clear and transparent", "quotations."]
+              },
+              {
+                "icon": "starFill",
+                "title": "Tailored to Your Needs",
+                "lines": ["Customized solutions", "for every project."]
+              },
+              {
+                "icon": "shieldFill",
+                "title": "Trusted Expertise",
+                "lines": ["Backed by years", "of experience."]
+              },
+              {
+                "icon": "headset",
+                "title": "Dedicated Support",
+                "lines": ["From planning to", "project completion."]
+              }
+            ]
+          }
+        }
+      },
+      "FAQ": {
+        "variants": {
+          "ConstrixFAQ1": {
+            "title": "Frequently Asked Questions",
+            "intro": "Find quick answers to common questions about our construction process, cost estimates, timelines, municipal approvals, and post-handover warranties.",
+            "items": [
+              {
+                "question": "What is the typical process for starting a design project?",
+                "answer": "Our process starts with a consultation to discuss your vision, followed by planning, design presentation, and implementation to achieve your ideal space."
+              },
+              {
+                "question": "How long does a typical interior design project take?",
+                "answer": "The timeline depends on the size and complexity of your project. After understanding your requirements, we provide a clear timeline covering planning, design, and execution."
+              },
+              {
+                "question": "Can I incorporate my existing furniture into the new design?",
+                "answer": "Absolutely! We can incorporate your existing furniture and favourite decor pieces into the new design while creating a cohesive and beautiful space."
+              },
+              {
+                "question": "What should I expect during the design consultation?",
+                "answer": "During the consultation, we discuss your lifestyle, preferences, budget, ideas, and project requirements to create a design plan that reflects your vision."
+              },
+              {
+                "question": "What payment structure do you follow?",
+                "answer": "We follow a milestone-based payment schedule tied to actual progress on-site (such as foundation completion, slab casting per level, masonry, MEP works, and final finishes). You only pay as each stage is completed and verified."
+              },
+              {
+                "question": "What warranty do you offer after project completion?",
+                "answer": "We provide a 10-year structural warranty on core concrete and RCC frameworks, along with a 12-month Defect Liability Period covering plumbing, electrical works, and waterproofing after handover."
+              },
+              {
+                "question": "Can I make design changes after construction has started?",
+                "answer": "Yes, changes can be accommodated through a formal Variation Order. Our engineering team reviews the requested changes for structural feasibility and provides an updated estimate and timeline for your approval."
+              },
+              {
+                "question": "How do you ensure material quality on-site?",
+                "answer": "We procure materials only from certified manufacturers (such as Tata Steel and UltraTech Cement) and conduct regular laboratory cube tests on concrete and steel to ensure high structural strength."
+              }
+            ],
+            "metaTitle": "Frequently Asked Questions (FAQ)",
+            "metaDescription": "Find clear answers to common questions about Archex construction services, costs, timelines, and warranties."
+          }
+        }
+      },
+      "Terms": {
+        "variants": {
+          "ConstrixTerms1": {
+            "title": "Terms & Conditions",
+            "intro": "These terms apply when you access the Archex website or engage our construction services. By using this site or approving an estimate, you agree to comply with these terms lawfully and in a manner that respects our contractual and safety standards.",
+            "items": [
+              {
+                "title": "Website information",
+                "content": "We aim to keep website information useful, accurate and current, but project descriptions, service estimates and other content are provided for general information and may change without prior notice. They do not constitute a formal binding construction contract, financial guarantee, or legal advice until a formal agreement is executed."
+              },
+              {
+                "title": "Scope of construction services",
+                "content": "Archex provides residential, commercial, industrial and civil infrastructure construction solutions. Specific project deliverables, material specifications, architectural designs and timelines will be defined in a separate written contract and Bill of Quantities (BOQ) signed between Archex and the client."
+              },
+              {
+                "title": "Estimates and milestone payments",
+                "content": "All cost estimates and quotations remain valid for 30 calendar days from the date of issue. Payments are linked to verified physical construction milestones (such as foundation, slab casting, masonry, MEP installations, and final handover) as outlined in the signed agreement. Invoices must be cleared within the agreed payment window to prevent site mobilization delays."
+              },
+              {
+                "title": "Client responsibilities and site access",
+                "content": "The client is responsible for providing unhindered physical access to the project site, confirming legal ownership of the property, securing necessary initial water and electricity connections, and granting prompt written approvals for architectural selections and material finishes."
+              },
+              {
+                "title": "Regulatory compliance and building permits",
+                "content": "All works executed by Archex comply with the National Building Code (NBC) and local municipal bylaws. Where liaison services are engaged, Archex assists with filing and documentation; however, official municipal scrutiny fees, taxes and statutory charges remain the client's responsibility."
+              },
+              {
+                "title": "Project timelines and delays",
+                "content": "Estimated delivery schedules are based on normal working conditions. Extensions of time may be granted in instances of Force Majeure (such as extreme natural disasters, government lockdowns, or unseasonal heavy rains) or client-requested architectural variations outside the original scope."
+              },
+              {
+                "title": "Quality standards and warranty",
+                "content": "Archex provides a 10-year structural warranty on core RCC and concrete frameworks, along with a 12-month Defect Liability Period covering plumbing, electrical works, waterproofing, and surface finishes from the formal handover date. Unauthorized structural modifications by third parties will void the warranty."
+              },
+              {
+                "title": "Intellectual property",
+                "content": "Architectural drawings, structural engineering plans, 3D renderings and technical designs created by Archex remain our intellectual property until all contractual dues are settled. Upon full payment, the client receives a license to use these plans exclusively for the constructed property."
+              },
+              {
+                "title": "Limitation of liability",
+                "content": "To the maximum extent permitted by applicable law, Archex shall not be liable for any indirect, incidental, or consequential damages resulting from third-party actions, unauthorized alterations, or delays outside our direct contractual control."
+              },
+              {
+                "title": "Governing law and dispute resolution",
+                "content": "These terms and any disputes arising out of construction agreements shall be governed by the laws of India. Any unresolved disputes shall be subject to arbitration in accordance with the Arbitration and Conciliation Act, 1996, with the venue in New Delhi, India."
+              }
+            ],
+            "metaTitle": "Terms and Conditions",
+            "metaDescription": "Terms and conditions governing the use of Archex website and construction services."
+          }
+        }
+      },
+      "PrivacyPolicy": {
+        "variants": {
+          "ConstrixPrivacyPolicy1": {
+            "title": "Privacy Policy",
+            "intro": "At Archex, we respect your privacy and are committed to safeguarding the personal information and property details you share with us. This policy outlines how we handle, store, and protect your data.",
+            "items": [
+              {
+                "title": "Information we collect",
+                "content": "We collect information necessary to provide accurate construction estimates, architectural designs, and project management services. This includes your name, contact telephone number, email address, physical address, property survey documents, CAD drawings, site photographs, and transaction details provided during inquiries or contract execution."
+              },
+              {
+                "title": "How we use your information",
+                "content": "Your information is used strictly to prepare Bills of Quantities (BOQ), communicate project milestones, manage on-site material deliveries, coordinate with statutory municipal authorities for plan approvals, issue warranty certifications, and respond to your service inquiries."
+              },
+              {
+                "title": "Information sharing and third parties",
+                "content": "We do not sell, rent, or trade your personal details to external marketing agencies. Project drawings and specifications may be shared only with certified subcontractors, structural testing laboratories (for NABL concrete and steel testing), and municipal bodies strictly on a need-to-know basis to fulfill construction deliverables."
+              },
+              {
+                "title": "Data protection and security",
+                "content": "We implement industry-standard technical and organizational security measures to protect your personal and project records from unauthorized access, modification, or disclosure. All digital transmissions through our website are secured with SSL encryption."
+              },
+              {
+                "title": "Cookies and website analytics",
+                "content": "Our website uses basic session and analytics cookies to ensure smooth navigation, load pages efficiently, and understand how visitors interact with our services. You can manage or disable cookies through your browser settings at any time without restricting access to general website content."
+              },
+              {
+                "title": "Your rights and data control",
+                "content": "You have the right to request access to the personal information we hold about you, request corrections to outdated contact details, or ask for the deletion of non-statutory records by writing to us at {email}."
+              },
+              {
+                "title": "Data retention",
+                "content": "We retain client project records, engineering calculations, and warranty documents for the duration required to fulfill our 10-year structural warranty commitments and applicable statutory audit obligations. General inquiry details that do not result in a contract are removed after 24 months."
+              },
+              {
+                "title": "Contact and grievance redressal",
+                "content": "If you have any questions or concerns regarding this Privacy Policy or how your data is handled, please contact our administrative desk at {email} or call {phone} during standard working hours."
+              }
+            ],
+            "metaTitle": "Privacy Policy",
+            "metaDescription": "Learn how Archex collects, uses, and protects your personal and project information."
+          }
+        }
+      },
+      "Sitemap": {
+        "variants": {
+          "ConstrixSitemap1": {
+            "title": "Sitemap",
+            "intro": "A quick and organized directory of all pages, specialized construction services, portfolio projects, blog posts, and legal policies on the Archex website.",
+            "metaTitle": "Sitemap",
+            "metaDescription": "Browse all pages, construction services, project categories, and articles on the Archex website.",
+            "testimonialsLink": {
+              "label": "Client Testimonials",
+              "href": "/testimonials"
+            },
+            "projectLinkSuffix": "Construction Projects",
+            "projectsHref": "/our-projects",
+            "groups": {
+              "main": {
+                "title": "Main Pages",
+                "text": "Primary navigation and essential company destinations:"
+              },
+              "services": {
+                "title": "Construction Services",
+                "text": "Turnkey civil, residential, commercial, and industrial engineering solutions:"
+              },
+              "projects": {
+                "title": "Projects & Portfolio",
+                "text": "Completed and ongoing construction works by sector:"
+              },
+              "blog": {
+                "title": "Blog & Industry Articles",
+                "text": "Construction tips, design ideas, and industry insights:"
+              },
+              "support": {
+                "title": "Support & Legal Information",
+                "text": "Contractual terms, privacy commitments, and customer assistance:"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "Veyra": {
+    "home": {
+      "about": {
+        "eyebrow": "About Us",
+        "titleFirstLine": "Our passion for design,",
+        "titleSecondLine": "your vision realized",
+        "description": "Our dedicated team of designers works closely with you to understand your vision and bring it to life with thoughtful attention to detail. Whether it is transforming a single room or an entire home.",
+        "button": {
+          "label": "More About Us",
+          "href": "/about-us"
+        },
+        "tagline": "15+ Years Of Experience",
+        "images": {
+          "primary": {
+            "src": "/images/about-1.webp",
+            "alt": "Luxury modern living room interior"
+          },
+          "secondary": {
+            "src": "/images/about-2.webp",
+            "alt": "Beautiful contemporary interior design"
+          }
+        }
+      },
+      "navbar": {
+        "logo": "/images/logo.webp",
+        "navigation": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "About",
+            "href": "/about-us"
+          },
+          {
+            "label": "Our Team",
+            "href": "/our-team"
+          },
+          {
+            "label": "Testimonials",
+            "href": "/testimonials"
+          },
+          {
+            "label": "Services",
+            "href": "/services"
+          },
+          {
+            "label": "Projects",
+            "href": "/projects"
+          },
+          {
+            "label": "Blog",
+            "href": "/blog"
+          },
+          {
+            "label": "Contact",
+            "href": "/contact"
+          }
+        ],
+        "quoteButton": {
+          "label": "Contact",
+          "href": "/contact"
+        },
+        "mobileTagline": "Architecture • Interiors • Design"
+      },
+      "footer": {
+        "backgroundImage": "/images/service-1.webp",
+        "logo": "/images/logo.webp",
+        "description": "Archex Architecture creates thoughtful residential and commercial spaces through creative, functional interior design.",
+        "discoverLink": {
+          "label": "Discover our studio",
+          "href": "/about-us"
+        },
+        "columns": [
+          {
+            "title": "Quick Links",
+            "items": [
+              {
+                "label": "Home",
+                "href": "/"
+              },
+              {
+                "label": "About Us",
+                "href": "/about-us"
+              },
+              {
+                "label": "Our Team",
+                "href": "/our-team"
+              },
+              {
+                "label": "Testimonials",
+                "href": "/testimonials"
+              },
+              {
+                "label": "Services",
+                "href": "/services"
+              },
+              {
+                "label": "Projects",
+                "href": "/projects"
+              },
+              {
+                "label": "Blog",
+                "href": "/blog"
+              },
+              {
+                "label": "Contact Us",
+                "href": "/contact"
+              }
+            ]
+          },
+          {
+            "title": "Our Services",
+            "items": [
+              {
+                "label": "Architectural Design",
+                "href": "/services"
+              },
+              {
+                "label": "Interior Design",
+                "href": "/services"
+              },
+              {
+                "label": "Landscape Design",
+                "href": "/services"
+              },
+              {
+                "label": "Project Management",
+                "href": "/services"
+              },
+              {
+                "label": "Sustainable Design",
+                "href": "/services"
+              },
+              {
+                "label": "Urban Planning",
+                "href": "/services"
+              }
+            ]
+          }
+        ],
+        "contactTitle": "Contact Us",
+        "contactItems": [
+          {
+            "label": "Address",
+            "lines": ["742 Evergreen Terrace,", "62704, United States"],
+            "href": "https://maps.google.com/?q=Myslowice+Poland",
+            "icon": "RiMapPin2Fill"
+          },
+          {
+            "label": "Phone",
+            "lines": ["+1 00000000000"],
+            "href": "tel:+100000000000",
+            "icon": "FaPhoneAlt"
+          },
+          {
+            "label": "Email",
+            "lines": ["info@XYZ.com"],
+            "href": "mailto:info@XYZ.com",
+            "icon": "MdEmail"
+          },
+          {
+            "label": "Website",
+            "lines": ["Archex Architecture"],
+            "href": "/",
+            "icon": "CiGlobe"
+          }
+        ],
+        "socialLinks": [
+          {
+            "label": "Facebook",
+            "href": "https://facebook.com",
+            "icon": "FaFacebookF"
+          },
+          {
+            "label": "Instagram",
+            "href": "https://instagram.com",
+            "icon": "FaInstagram"
+          },
+          {
+            "label": "LinkedIn",
+            "href": "https://linkedin.com",
+            "icon": "FaLinkedinIn"
+          },
+          {
+            "label": "YouTube",
+            "href": "https://youtube.com",
+            "icon": "FaYoutube"
+          }
+        ],
+        "copyright": "Copyright © 2026. All Rights Reserved. Powered By ",
+        "designBy": "Lestow."
+      },
+      "clientLogos": [
+        {
+          "name": "CAMPS",
+          "subtitle": "",
+          "type": "camps"
+        },
+        {
+          "name": "Salvatore",
+          "subtitle": "new york",
+          "type": "salvatore"
+        },
+        {
+          "name": "ROVELLA",
+          "subtitle": "R O V E L L A",
+          "type": "rovella"
+        },
+        {
+          "name": "LLOYD",
+          "subtitle": "M A N A G E M E N T",
+          "type": "lloyd"
+        },
+        {
+          "name": "Cupcakes",
+          "subtitle": "from new york",
+          "type": "cupcakes"
+        }
+      ],
+      "hero": {
+        "slides": [
+          {
+            "eyebrow": "DISCOVER ARCHEX",
+            "title": ["CREATIVE", "UNIQUE DESIGN"],
+            "highlight": "",
+            "description": "Architecture viverra tristique justo duis vitaen damin neque nivam aestan the miss fermen.",
+            "image": "/images/hero1.webp",
+            "featuredImage": "/images/hero1.webp",
+            "project": "Modern Art Museum",
+            "location": "Florida",
+            "year": "2026",
+            "category": "Architecture",
+            "metaLabels": ["ARCHITECTURE", "DESIGN"],
+            "ctaLabel": "Explore More"
+          },
+          {
+            "eyebrow": "MODERN ARCHITECTURE",
+            "title": ["INSPIRED", "BY NATURE"],
+            "highlight": "",
+            "description": "Creating timeless architectural spaces with elegant details and extraordinary experiences.",
+            "image": "/images/hero2.webp",
+            "featuredImage": "/images/hero2.webp",
+            "project": "Dark Brown Tower",
+            "location": "Victoria",
+            "year": "2026",
+            "category": "Architecture",
+            "metaLabels": ["ARCHITECTURE", "DESIGN"],
+            "ctaLabel": "Discover Projects"
+          },
+          {
+            "eyebrow": "DESIGN YOUR DREAM",
+            "title": ["BEAUTIFUL", "LIVING SPACES"],
+            "highlight": "",
+            "description": "We transform creative visions into exceptional spaces through innovative architectural design.",
+            "image": "/images/hero3.webp",
+            "featuredImage": "/images/hero3.webp",
+            "project": "Private Modern Villa",
+            "location": "New York",
+            "year": "2026",
+            "category": "Architecture",
+            "metaLabels": ["ARCHITECTURE", "DESIGN"],
+            "ctaLabel": "Our Services"
+          }
+        ]
+      },
+      "process": {
+        "eyebrow": "Our Process",
+        "title": ["Our Step-by-Step", "Process Delivers"],
+        "description": "From concept to creation, we follow a structured and transparent process to turn your vision into thoughtfully designed spaces.",
+        "steps": [
+          {
+            "number": "01",
+            "title": "Planning & Ideas",
+            "description": "We begin by understanding your goals, space requirements and lifestyle to create a clear vision and strategic plan for the project.",
+            "image": "/images/home/banner2.webp",
+            "icon": "PencilRuler",
+            "linkLabel": "Discuss your project",
+            "linkHref": "/contact"
+          },
+          {
+            "number": "02",
+            "title": "Design Development",
+            "description": "Our designers create detailed concepts, layouts and 3D visualizations, keeping you involved at every stage for a design that truly fits your vision.",
+            "image": "/images/home/banner3.webp",
+            "icon": "DraftingCompass",
+            "linkLabel": "Discuss your project",
+            "linkHref": "/contact"
+          },
+          {
+            "number": "03",
+            "title": "Execution & Delivery",
+            "description": "We manage construction, material selection and quality checks to ensure timely, flawless delivery of your dream space.",
+            "image": "/images/home/banner4.webp",
+            "icon": "HardHat",
+            "linkLabel": "Discuss your project",
+            "linkHref": "/contact"
+          }
+        ]
+      },
+      "projects": {
+        "label": "Our Projects",
+        "items": [
+          {
+            "number": "01",
+            "title": "Modern Art Museum",
+            "location": "Florida",
+            "category": "Architecture",
+            "image": "/images/interior-4.webp",
+            "href": "/projects",
+            "position": "center"
+          },
+          {
+            "number": "02",
+            "title": "Dark Brown Tower",
+            "location": "Victoria",
+            "category": "Architecture",
+            "image": "/images/service-3.webp",
+            "href": "/projects",
+            "position": "center"
+          },
+          {
+            "number": "03",
+            "title": "Private Modern Villa",
+            "location": "New York",
+            "category": "Interior Design",
+            "image": "/images/service-2.webp",
+            "href": "/projects",
+            "position": "center"
+          },
+          {
+            "number": "04",
+            "title": "Luxury Living Space",
+            "location": "California",
+            "category": "Interior Design",
+            "image": "/images/service-1.webp",
+            "href": "/projects",
+            "position": "center"
+          }
+        ],
+        "prevLabel": "PREV",
+        "nextLabel": "NEXT",
+        "verticalLabel": "ARCHITECTURE"
+      },
+      "services": {
+        "label": "What We Do",
+        "title": "Our Services",
+        "viewAllLabel": "View All Services",
+        "viewAllHref": "/services",
+        "image": "/images/home/services-building.webp",
+        "imageAlt": "Contemporary architecture and landscaped commercial building",
+        "badge": "Designed with purpose",
+        "items": [
+          {
+            "title": "Residential Interior Design",
+            "description": "We create personalized living spaces that reflect your style and functional needs.",
+            "icon": "Sofa",
+            "href": "/services/service-details"
+          },
+          {
+            "title": "Commercial Interior Design",
+            "description": "Enhancing business environments with professional, functional, and aesthetic appeal.",
+            "icon": "Building2",
+            "href": "/services/service-details"
+          },
+          {
+            "title": "Furniture And Decor Selection",
+            "description": "Our experts help you choose the perfect furniture and decor to complement your style.",
+            "icon": "Sofa",
+            "href": "/services/service-details"
+          },
+          {
+            "title": "Project Management",
+            "description": "Careful coordination, clear planning and considered execution to keep every project moving forward.",
+            "icon": "ClipboardList",
+            "href": "/services"
+          },
+          {
+            "title": "Urban Planning",
+            "description": "Forward-thinking planning that brings communities, infrastructure and sustainable development together.",
+            "icon": "MapPinned",
+            "href": "/services"
+          }
+        ]
+      },
+      "testimonials": {
+        "eyebrow": "Clients Love Us",
+        "items": [
+          {
+            "quote": "I could not be happier with the transformation of my home! From our very first consultation, the team took the time to understand my vision and preferences.",
+            "name": "Arlene McCoy",
+            "role": "Co Founder",
+            "avatar": "/images/testimonials/client-1.webp",
+            "projectImage": "/images/service-1.webp"
+          },
+          {
+            "quote": "An absolutely wonderful experience! Their creativity, attention to detail, and professionalism transformed our space into something truly special.",
+            "name": "Leslie Alexander",
+            "role": "Business Owner",
+            "avatar": "/images/testimonials/client-2.webp",
+            "projectImage": "/images/service-2.webp"
+          },
+          {
+            "quote": "The entire design process was seamless. The team understood exactly what we wanted and delivered a beautiful interior beyond our expectations.",
+            "name": "Cody Fisher",
+            "role": "Homeowner",
+            "avatar": "/images/testimonials/client-3.webp",
+            "projectImage": "/images/service-3.webp"
+          }
+        ]
+      },
+      "contactCta": {
+        "eyebrow": "Let's Create Together",
+        "title": ["Have a Project", "in Mind?"],
+        "description": "Get in touch with our team and let's turn your ideas into extraordinary spaces.",
+        "button": {
+          "label": "Get in Touch",
+          "href": "/contact"
+        },
+        "image": "/images/home/contact-interior.webp",
+        "imageAlt": "Contemporary luxury interior with warm wooden finishes and garden views"
+      }
+    },
+    "pages": {
+      "heroes": {
+        "about": {
+          "title": "About Us",
+          "image": "/images/hero-banner.webp",
+          "imageAlt": "Contemporary architecture beside a natural rocky landscape"
+        },
+        "blog": {
+          "title": "Blogs",
+          "image": "/images/hero-banner.webp",
+          "imageAlt": "Contemporary architecture beside a natural rocky landscape"
+        },
+        "blogDetails": {
+          "title": "Blogs Detail",
+          "image": "/images/hero-banner.webp",
+          "imageAlt": "Contemporary architecture beside a natural rocky landscape"
+        },
+        "contact": {
+          "title": "Contact Us",
+          "image": "/images/hero-banner.webp",
+          "imageAlt": "Contemporary architecture beside a natural rocky landscape"
+        },
+        "quote": {
+          "title": "Get a Quote",
+          "image": "/images/hero-banner.webp",
+          "imageAlt": "Contemporary architecture beside a natural rocky landscape"
+        },
+        "team": {
+          "title": "Our Team",
+          "image": "/images/hero-banner.webp",
+          "imageAlt": "Contemporary architecture beside a natural rocky landscape"
+        },
+        "projects": {
+          "title": "Projects",
+          "image": "/images/hero-banner.webp",
+          "imageAlt": "Contemporary architecture beside a natural rocky landscape"
+        },
+        "projectsDetail": {
+          "title": "Projects Detail",
+          "image": "/images/hero-banner.webp",
+          "imageAlt": "Contemporary architecture beside a natural rocky landscape"
+        },
+        "services": {
+          "title": "Services",
+          "image": "/images/hero-banner.webp",
+          "imageAlt": "Contemporary architecture beside a natural rocky landscape"
+        },
+        "servicesDetail": {
+          "title": "Services Detail",
+          "image": "/images/hero-banner.webp",
+          "imageAlt": "Contemporary architecture beside a natural rocky landscape"
+        },
+        "testimonials": {
+          "title": "Testimonials",
+          "image": "/images/hero-banner.webp",
+          "imageAlt": "Contemporary architecture beside a natural rocky landscape"
+        }
+      },
+      "blog": {
+        "eyebrow": "OUR BLOGS",
+        "titleFirst": "Insights &",
+        "titleHighlight": "Inspiration",
+        "description": "Explore our latest thoughts, design ideas and expert insights on architecture, interiors and modern living.",
+        "readArticleLabelPrefix": "Read",
+        "readMoreLabel": "Read More",
+        "detailsHref": "/blog/blog-details",
+        "items": [
+          {
+            "id": "1",
+            "date": "18",
+            "month": "SEP 2026",
+            "category": "ARCHITECTURE",
+            "title": "How Modern Architecture Shapes Better Living Spaces",
+            "description": "Discover how thoughtful architectural design can enhance everyday living with functionality, aesthetics and sustainability.",
+            "image": "/images/blogs/gallery1.webp",
+            "href": "/blog/blog-details"
+          },
+          {
+            "id": "2",
+            "date": "12",
+            "month": "SEP 2026",
+            "category": "INTERIOR DESIGN",
+            "title": "Top Interior Design Trends to Watch in 2026",
+            "description": "From natural materials to minimalist aesthetics, explore the top interior design trends that are defining modern homes and workplaces.",
+            "image": "/images/blogs/project-detail.webp",
+            "href": "/blog/blog-details"
+          },
+          {
+            "id": "3",
+            "date": "05",
+            "month": "SEP 2026",
+            "category": "LANDSCAPE DESIGN",
+            "title": "Creating Outdoor Spaces that Inspire Relaxation",
+            "description": "Learn how landscape design can transform your outdoor areas into beautiful, functional and relaxing retreats.",
+            "image": "/images/blogs/gallery3.webp",
+            "href": "/blog/blog-details"
+          },
+          {
+            "id": "4",
+            "date": "19",
+            "month": "SEP 2026",
+            "category": "ARCHITECTURE",
+            "title": "How Modern Architecture Shapes Better Living Spaces",
+            "description": "Discover how thoughtful architectural design can enhance everyday living with functionality, aesthetics and sustainability.",
+            "image": "/images/blogs/gallery1.webp",
+            "href": "/blog/blog-details"
+          },
+          {
+            "id": "5",
+            "date": "13",
+            "month": "SEP 2026",
+            "category": "INTERIOR DESIGN",
+            "title": "Top Interior Design Trends to Watch in 2026",
+            "description": "From natural materials to minimalist aesthetics, explore the top interior design trends that are defining modern homes and workplaces.",
+            "image": "/images/blogs/project-detail.webp",
+            "href": "/blog/blog-details"
+          },
+          {
+            "id": "6",
+            "date": "03",
+            "month": "SEP 2026",
+            "category": "LANDSCAPE DESIGN",
+            "title": "Creating Outdoor Spaces that Inspire Relaxation",
+            "description": "Learn how landscape design can transform your outdoor areas into beautiful, functional and relaxing retreats.",
+            "image": "/images/blogs/gallery3.webp",
+            "href": "/blog/blog-details"
+          }
+        ]
+      },
+      "blogDetails": {
+        "article": {
+          "category": "Architecture",
+          "dateTime": "2026-09-18",
+          "date": "18 Sep 2026",
+          "title": "How Modern Architecture Shapes Better Living Spaces",
+          "description": "Discover how thoughtful architectural design can enhance everyday living with functionality, aesthetics and sustainability.",
+          "image": "/images/blogs/gallery3.webp",
+          "imageAlt": "Modern luxury residence with illuminated glass windows and landscaped gardens",
+          "features": [
+            {
+              "title": "Overview",
+              "text": "Modern architecture is more than just a visual style — it's a thoughtful approach to creating spaces that improve the way we live. By combining innovative design, functional layouts and sustainable practices, modern homes and commercial spaces can be both beautiful and practical."
+            },
+            {
+              "title": "Functionality Meets Aesthetics",
+              "text": "Modern architectural design focuses on open spaces, natural light and clean lines. These elements not only create a visually appealing environment but also make spaces more functional, comfortable and efficient for everyday living."
+            },
+            {
+              "title": "Sustainable and Future-Ready",
+              "text": "Sustainability is a key part of modern architecture. From energy-efficient materials to environmentally conscious design practices, modern spaces are built to reduce environmental impact while providing long-term comfort and value."
+            }
+          ],
+          "quote": "Great architecture goes beyond appearance — it creates spaces that inspire, support and elevate everyday life.",
+          "gallery": [
+            {
+              "image": "/images/blogs/gallery1.webp",
+              "imageAlt": "Contemporary living room with natural materials"
+            },
+            {
+              "image": "/images/blogs/gallery2.webp",
+              "imageAlt": "Modern kitchen with wooden cabinetry and natural light"
+            }
+          ]
+        },
+        "sidebar": {
+          "recentBlogs": [
+            {
+              "title": "How Modern Architecture Shapes Better Living Spaces",
+              "date": "18 Sep 2026",
+              "image": "/images/blogs/gallery3.webp",
+              "href": "/blog"
+            },
+            {
+              "title": "Top Interior Design Trends to Watch in 2026",
+              "date": "12 Sep 2026",
+              "image": "/images/blogs/gallery1.webp",
+              "href": "/blog"
+            },
+            {
+              "title": "Creating Outdoor Spaces that Inspire Relaxation",
+              "date": "05 Sep 2026",
+              "image": "/images/blogs/gallery2.webp",
+              "href": "/blog"
+            },
+            {
+              "title": "Sustainable Design for a Better Tomorrow",
+              "date": "28 Aug 2026",
+              "image": "/images/blogs/project-detail.webp",
+              "href": "/blog"
+            }
+          ],
+          "categories": [
+            "Architecture",
+            "Interior Design",
+            "Landscape Design",
+            "Project Management",
+            "Sustainable Design",
+            "Urban Planning"
+          ],
+          "categoryHrefPrefix": "/blog",
+          "categoriesAriaLabel": "Blog categories",
+          "recentBlogsTitle": "Recent Blogs",
+          "categoriesTitle": "Categories",
+          "shareTitle": "Share This Post",
+          "shareOnLabelPrefix": "Share on",
+          "shareLinks": [
+            {
+              "label": "Facebook",
+              "icon": "f",
+              "kind": "facebook",
+              "href": "https://www.facebook.com/sharer/sharer.php?u={url}"
+            },
+            {
+              "label": "Instagram",
+              "icon": "◎",
+              "kind": "instagram",
+              "href": "https://www.instagram.com/"
+            },
+            {
+              "label": "LinkedIn",
+              "icon": "in",
+              "kind": "linkedin",
+              "href": "https://www.linkedin.com/sharing/share-offsite/?url={url}"
+            }
+          ],
+          "copyLinkLabel": "Copy article link",
+          "consultationTitle": "Need a Consultation?",
+          "consultationDescription": "Let’s discuss your project and turn your vision into exceptional spaces.",
+          "consultationButton": "Get in Touch",
+          "consultationHref": "/contact"
+        }
+      },
+      "contact": {
+        "section": {
+          "eyebrow": "Contact Us",
+          "titleFirst": "Let’s Discuss",
+          "titleSecond": "Your",
+          "titleHighlight": "Next Project",
+          "description": "We’d love to hear about your ideas, answer your questions and help you create exceptional spaces.",
+          "items": [
+            {
+              "title": "Call Us",
+              "lines": ["+1 000 000 0000"],
+              "type": "phone",
+              "href": "tel:+100000000000"
+            },
+            {
+              "title": "Email Us",
+              "lines": ["info@veyrastudio.com"],
+              "type": "email",
+              "href": "mailto:info@veyrastudio.com"
+            },
+            {
+              "title": "Visit Us",
+              "lines": ["123 Design Avenue,", "New York, NY 10001, USA"],
+              "type": "location",
+              "href": "https://maps.google.com/?q=123+Design+Avenue+New+York"
+            }
+          ],
+          "image": "/images/contact/project-detail.webp",
+          "imageAlt": "Contemporary luxury architecture with warm lighting, glass walls, and landscaped gardens"
+        },
+        "form": {
+          "ariaLabel": "Contact our studio",
+          "sendMessageEyebrow": "Send a Message",
+          "titleFirst": "Get In",
+          "titleHighlight": "Touch",
+          "description": "Fill out the form below and our team will get back to you as soon as possible.",
+          "fields": {
+            "fullName": {
+              "label": "Full Name",
+              "placeholder": "Enter your name"
+            },
+            "email": {
+              "label": "Email Address",
+              "placeholder": "Enter your email"
+            },
+            "phone": {
+              "label": "Phone Number",
+              "placeholder": "Enter your phone number"
+            },
+            "projectType": {
+              "label": "Project Type",
+              "placeholder": "Select project type"
+            },
+            "location": {
+              "label": "Project Location",
+              "placeholder": "Enter your project location"
+            },
+            "message": {
+              "label": "Message",
+              "placeholder": "Tell us about your project requirements..."
+            }
+          },
+          "projectTypes": [
+            "Residential Design",
+            "Commercial Design",
+            "Interior Design",
+            "Architecture",
+            "Renovation",
+            "Other"
+          ],
+          "submitLabel": "Send Message",
+          "submittingLabel": "Sending...",
+          "successMessage": "Demo submission completed. Connect your backend to deliver this enquiry to your inbox.",
+          "locationEyebrow": "Our Location",
+          "locationTitleFirst": "Visit Our",
+          "locationTitleHighlight": "Studio",
+          "locationDescription": "We’re conveniently located in the heart of New York. Stop by our studio to discuss your project in person.",
+          "mapTitle": "Archex Architecture location map in New York",
+          "mapUrl": "https://maps.google.com/maps?q=123%20Design%20Avenue%2C%20New%20York%2C%20NY%2010001&t=&z=13&ie=UTF8&iwloc=&output=embed",
+          "studioName": "Archex Architecture",
+          "addressLines": ["123 Design Avenue,", "New York, NY 10001, USA"],
+          "mapAddressLines": ["123 Design Avenue,", "New York, NY 10001"],
+          "officeEyebrow": "Our Office",
+          "officeImage": "/images/contact/gallery1.webp",
+          "officeImageAlt": "Warm and contemporary Archex Architecture office interior",
+          "phone": "+1 234 567 8900",
+          "phoneHref": "tel:+100000000000",
+          "email": "info@veyrastudio.com",
+          "emailHref": "mailto:info@veyrastudio.com",
+          "hours": ["Mon - Sat: 9:00 AM - 6:00 PM", "Sunday: Closed"]
+        }
+      },
+      "quote": {
+        "eyebrow": "Get a Quote",
+        "titleFirst": "Let’s Bring Your",
+        "titleSecond": "Vision to",
+        "titleHighlight": "Life",
+        "description": "Share your requirements with us and our team will get back to you with a customised quote tailored to your project.",
+        "image": "/images/get-quote/banner4.webp",
+        "imageAlt": "Contemporary luxury residence designed by Archex Architecture",
+        "benefits": [
+          {
+            "title": "Customised Quote",
+            "description": "Tailored to your needs and budget.",
+            "icon": "FileText"
+          },
+          {
+            "title": "Expert Guidance",
+            "description": "Consult with our design specialists.",
+            "icon": "MessageCircle"
+          },
+          {
+            "title": "Quick Response",
+            "description": "We'll get back to you shortly.",
+            "icon": "CheckCircle2"
+          }
+        ],
+        "formTitleFirst": "Request a",
+        "formTitleHighlight": "Quote",
+        "formDescription": "Fill out the form below and tell us about your project. Our team will reach out with a personalised quote.",
+        "fields": {
+          "fullName": {
+            "label": "Full Name",
+            "placeholder": "Enter your name"
+          },
+          "email": {
+            "label": "Email Address",
+            "placeholder": "Enter your email"
+          },
+          "phone": {
+            "label": "Phone Number",
+            "placeholder": "Enter phone number"
+          },
+          "projectType": {
+            "label": "Project Type",
+            "placeholder": "Select project type"
+          },
+          "location": {
+            "label": "Project Location",
+            "placeholder": "Enter your location"
+          },
+          "budget": {
+            "label": "Estimated Budget",
+            "placeholder": "Select budget range"
+          },
+          "timeline": {
+            "label": "Preferred Timeline",
+            "placeholder": "Select timeline"
+          },
+          "details": {
+            "label": "Project Details",
+            "placeholder": "Tell us about your project requirements..."
+          }
+        },
+        "projectTypes": [
+          "Architectural Design",
+          "Interior Design",
+          "Landscape Design",
+          "Residential Design",
+          "Commercial Design",
+          "Project Management",
+          "Consultation"
+        ],
+        "budgets": [
+          "Below ₹5 Lakhs",
+          "₹5–10 Lakhs",
+          "₹10–25 Lakhs",
+          "₹25–50 Lakhs",
+          "₹50 Lakhs–1 Crore",
+          "Above ₹1 Crore"
+        ],
+        "timelines": [
+          "Immediately",
+          "Within 1 Month",
+          "1–3 Months",
+          "3–6 Months",
+          "Flexible"
+        ],
+        "uploadTitle": "Upload Files (Optional)",
+        "uploadDescription": "Upload reference images, floor plans or any other document. Max 10 MB total, JPG, PNG, PDF.",
+        "invalidFilesMessage": "Please select JPG, PNG or PDF files within a combined 10 MB limit.",
+        "invalidPhoneMessage": "Please enter a valid phone number.",
+        "apiErrorMessage": "Unable to submit your request.",
+        "submitLabel": "Request a Quote",
+        "submittingLabel": "Submitting...",
+        "successMessage": "Your quote request has been submitted successfully!",
+        "defaultErrorMessage": "Something went wrong. Please try again.",
+        "privacyMessage": "Your project details will be handled with care."
+      },
+      "team": {
+        "about": {
+          "eyebrow": "Our Team",
+          "titleFirst": "Meet Our",
+          "titleHighlight": "Expert Team",
+          "description": "A passionate team of architects, designers and project specialists working together to create spaces that inspire and elevate everyday living.",
+          "image": "/images/team/about-team.webp",
+          "imageAlt": "Contemporary architectural interior with natural stone and warm wood finishes",
+          "imageBadgeLines": ["People", "Behind", "Exceptional", "Spaces"],
+          "featureLines": ["Designing", "People-Centric", "Spaces"],
+          "previousLabel": "Previous team members",
+          "nextLabel": "Next team members",
+          "linkedInLabel": "on LinkedIn",
+          "instagramLabel": "on Instagram",
+          "emailLabelPrefix": "Email",
+          "goToSlideLabel": "Go to team slide"
+        },
+        "members": [
+          {
+            "name": "Harry R. Blackston",
+            "role": "Co-Founder & CEO",
+            "image": "/images/team-1.webp",
+            "linkedin": "#",
+            "instagram": "#",
+            "emailHref": "mailto:info@XYZ.com"
+          },
+          {
+            "name": "Alexa Brook",
+            "role": "Human Resources Manager",
+            "image": "/images/team-2.webp",
+            "linkedin": "#",
+            "instagram": "#",
+            "emailHref": "mailto:info@XYZ.com"
+          },
+          {
+            "name": "Suzen Hilly",
+            "role": "Civil Engineering",
+            "image": "/images/team-3.webp",
+            "linkedin": "#",
+            "instagram": "#",
+            "emailHref": "mailto:info@XYZ.com"
+          },
+          {
+            "name": "Kavya Rao",
+            "role": "Design Consultant",
+            "image": "/images/team/team4.webp",
+            "linkedin": "https://www.linkedin.com/",
+            "instagram": "https://www.instagram.com/",
+            "emailHref": "mailto:kavya@example.com"
+          },
+          {
+            "name": "Vikram Sharma",
+            "role": "Senior Architect",
+            "image": "/images/team/team3.webp",
+            "linkedin": "https://www.linkedin.com/",
+            "instagram": "https://www.instagram.com/",
+            "emailHref": "mailto:vikram@example.com"
+          },
+          {
+            "name": "Ananya Verma",
+            "role": "Interior Stylist",
+            "image": "/images/team/team1.webp",
+            "linkedin": "https://www.linkedin.com/",
+            "instagram": "https://www.instagram.com/",
+            "emailHref": "mailto:ananya@example.com"
+          }
+        ]
+      },
+      "featuredWork": {
+        "eyebrow": "Featured Work",
+        "titleFirst": "Our",
+        "titleHighlight": "Projects",
+        "description": "A collection of thoughtfully designed spaces that reflect our commitment to quality, functionality and timeless design.",
+        "filterLabel": "Filter projects by category",
+        "detailsHref": "/projects/projects-detail",
+        "categories": [
+          "All",
+          "Residential",
+          "Commercial",
+          "Interior",
+          "Landscape"
+        ],
+        "items": [
+          {
+            "title": "The Willow Residence",
+            "category": "Residential",
+            "location": "California, USA",
+            "image": "/images/home/banner2.webp",
+            "imageAlt": "Contemporary residence framed by a landscaped garden"
+          },
+          {
+            "title": "Horizon Office",
+            "category": "Commercial",
+            "location": "New York, USA",
+            "image": "/images/home/banner3.webp",
+            "imageAlt": "Modern glass-fronted commercial building"
+          },
+          {
+            "title": "Urban Luxe",
+            "category": "Interior",
+            "location": "Miami, USA",
+            "image": "/images/home/banner4.webp",
+            "imageAlt": "Warm, contemporary living room with natural finishes"
+          },
+          {
+            "title": "Cedar Ridge Retreat",
+            "category": "Landscape",
+            "location": "Oregon, USA",
+            "image": "/images/home/banner5.webp",
+            "imageAlt": "A modern retreat integrated with its surrounding landscape"
+          },
+          {
+            "title": "The Courtyard House",
+            "category": "Residential",
+            "location": "Austin, USA",
+            "image": "/images/home/banner6.webp",
+            "imageAlt": "Modern family home with a private courtyard"
+          },
+          {
+            "title": "The Glass Pavilion",
+            "category": "Commercial",
+            "location": "Seattle, USA",
+            "image": "/images/home/banner7.webp",
+            "imageAlt": "Contemporary pavilion with expansive glass walls"
+          }
+        ]
+      },
+      "projectDetails": {
+        "titleFirst": "Modern Family",
+        "titleHighlight": "Residence",
+        "description": "A contemporary home designed to offer a perfect balance of elegance, functionality and comfort for modern family living.",
+        "heroImage": "/images/projects/project-detail.webp",
+        "heroImageAlt": "Modern family residence with contemporary architecture, warm lighting and landscaped gardens",
+        "overviewTitleFirst": "Project",
+        "overviewTitleHighlight": "Overview",
+        "overview": "The Modern Family Residence is a thoughtfully designed home that blends contemporary architecture with warm, functional interiors. The project focuses on creating open, airy spaces, seamlessly connecting indoor and outdoor living while maintaining privacy and comfort for a modern family lifestyle.",
+        "approachTitleFirst": "Design",
+        "approachTitleHighlight": "Approach",
+        "approach": "Our design approach centers on minimal aesthetics, natural materials and abundant natural light. Every element, from spatial planning to material selection, is carefully considered to ensure a cohesive, elegant and timeless design that enhances everyday living.",
+        "details": [
+          {
+            "icon": "FiHome",
+            "label": "Project Name",
+            "value": "Modern Family Residence"
+          },
+          {
+            "icon": "FiMapPin",
+            "label": "Location",
+            "value": "New York, USA"
+          },
+          {
+            "icon": "FiLayers",
+            "label": "Project Type",
+            "value": "Residential"
+          },
+          {
+            "icon": "FiMaximize",
+            "label": "Project Area",
+            "value": "4,200 Sq. Ft."
+          },
+          {
+            "icon": "FiCalendar",
+            "label": "Year Completed",
+            "value": "2024"
+          },
+          {
+            "icon": "FiSettings",
+            "label": "Services",
+            "value": "Architecture, Interior Design, Landscape Design"
+          }
+        ],
+        "features": [
+          "Spacious open-plan living area",
+          "Floor-to-ceiling glass windows",
+          "Modern kitchen with premium finishes",
+          "Outdoor lounge and landscaped garden",
+          "Sustainable and energy-efficient design"
+        ],
+        "principles": [
+          {
+            "icon": "FaLeaf",
+            "title": "Sustainable Design",
+            "description": "Energy-efficient solutions for a greener future."
+          },
+          {
+            "icon": "FiAward",
+            "title": "Premium Materials",
+            "description": "High-quality materials for lasting beauty."
+          },
+          {
+            "icon": "FiUsers",
+            "title": "Client-Centric",
+            "description": "Designed around the client's lifestyle and needs."
+          }
+        ],
+        "projectOverviewHeading": "Project",
+        "projectDetailsHeading": "Project",
+        "projectDetailsHeadingHighlight": "Details",
+        "keyFeaturesHeading": "Key",
+        "keyFeaturesHeadingHighlight": "Features",
+        "ctaEyebrow": "Like this project?",
+        "ctaTitleFirst": "Let's Discuss",
+        "ctaTitleSecond": "Your Project",
+        "ctaButton": "Get a Quote",
+        "ctaHref": "/contact"
+      },
+      "projectDetailGallery": {
+        "titleFirst": "Project",
+        "titleHighlight": "Gallery",
+        "previousLabel": "Previous projects",
+        "nextLabel": "Next projects",
+        "goToProjectLabel": "Go to project",
+        "items": [
+          {
+            "image": "/images/projects/gallery1.webp",
+            "title": "Contemporary Living Room",
+            "category": "Interior Design",
+            "alt": "Luxury contemporary living room with warm wood finishes"
+          },
+          {
+            "image": "/images/projects/gallery2.webp",
+            "title": "Modern Kitchen",
+            "category": "Interior Design",
+            "alt": "Modern kitchen with a wooden island and pendant lighting"
+          },
+          {
+            "image": "/images/projects/gallery3.webp",
+            "title": "Luxury Bedroom",
+            "category": "Residential Design",
+            "alt": "Elegant bedroom with natural wood and floor-to-ceiling windows"
+          },
+          {
+            "image": "/images/projects/gallery2.webp",
+            "title": "Modern Family Residence",
+            "category": "Architecture",
+            "alt": "Contemporary residential architecture"
+          },
+          {
+            "image": "/images/projects/gallery3.webp",
+            "title": "Refined Living Spaces",
+            "category": "Interior Design",
+            "alt": "Refined contemporary interior with natural materials"
+          }
+        ]
+      },
+      "services": {
+        "showcase": {
+          "image": "/images/services/residence2.webp",
+          "imageAlt": "Contemporary architectural residence designed by Archex Architecture",
+          "secondaryImage": "/images/services/residence1.webp",
+          "secondaryImageAlt": "Architectural facade and landscaped outdoor space",
+          "eyebrow": "Our Services",
+          "titleFirst": "Transform",
+          "titleSecond": "Your Space",
+          "titleHighlight": "with Archex Architecture",
+          "experience": "Since 2000",
+          "discipline": "Architecture & Interior",
+          "description": "We offer end-to-end architectural and interior design services to create functional, aesthetic and timeless spaces.",
+          "items": [
+            {
+              "number": "01",
+              "title": "Architectural Design",
+              "href": "/services/services-detail"
+            },
+            {
+              "number": "02",
+              "title": "Interior Design",
+              "href": "/services/services-detail"
+            },
+            {
+              "number": "03",
+              "title": "Landscape Design",
+              "href": "/services/services-detail"
+            },
+            {
+              "number": "04",
+              "title": "Project Management",
+              "href": "/services/services-detail"
+            },
+            {
+              "number": "05",
+              "title": "Urban Planning",
+              "href": "/services/services-detail"
+            },
+            {
+              "number": "06",
+              "title": "Residential Design",
+              "href": "/services/services-detail"
+            },
+            {
+              "number": "07",
+              "title": "Commercial Design",
+              "href": "/services/services-detail"
+            },
+            {
+              "number": "08",
+              "title": "Consultation",
+              "href": "/contact"
+            }
+          ],
+          "ctaLabel": "Discuss Your Project",
+          "ctaHref": "/services/services-detail"
+        },
+        "architecturalDesign": {
+          "sectionNumber": "01",
+          "sideLabel": "About Service",
+          "eyebrow": "Architecture & Design",
+          "titleFirst": "Designing Spaces",
+          "titleSecond": "for a",
+          "titleHighlight": "Better Tomorrow",
+          "description": "Our architectural design services focus on creating spaces that are innovative, functional and sustainable. We combine aesthetics with practicality to design environments that reflect your vision and meet modern lifestyle needs.",
+          "ctaLabel": "Enquire Now",
+          "ctaHref": "/contact",
+          "image": "/images/services/residence1.webp",
+          "imageAlt": "Contemporary modern architectural residence",
+          "secondaryImage": "/images/services/residence2.webp",
+          "secondaryImageAlt": "Architectural facade and landscaped entrance detail"
+        },
+        "keyFeatures": {
+          "sectionNumber": "02",
+          "label": "Key Features",
+          "image": "/images/services/residence1.webp",
+          "imageAlt": "Contemporary living room with floor-to-ceiling glass windows and warm wooden interiors",
+          "items": [
+            {
+              "number": "01",
+              "title": "Custom Design Solutions",
+              "description": "Tailored designs to match your unique needs and vision.",
+              "icon": "Palette"
+            },
+            {
+              "number": "02",
+              "title": "Sustainable Approach",
+              "description": "Eco-friendly and energy-efficient design practices.",
+              "icon": "Leaf"
+            },
+            {
+              "number": "03",
+              "title": "Functional & Aesthetic",
+              "description": "Spaces that blend beauty with everyday functionality.",
+              "icon": "Lightbulb"
+            },
+            {
+              "number": "04",
+              "title": "End-to-End Support",
+              "description": "From concept to completion, with expert guidance at every step.",
+              "icon": "PanelsTopLeft"
+            }
+          ]
+        },
+        "designProcess": {
+          "sectionNumber": "03",
+          "label": "Our Process",
+          "titleFirst": "Our",
+          "titleHighlight": "Design Process",
+          "description": "A structured and collaborative approach to bring your vision to life, from the first conversation to the final finishing touches.",
+          "items": [
+            {
+              "number": "01",
+              "title": "Consultation",
+              "description": "Understanding your goals, requirements and lifestyle."
+            },
+            {
+              "number": "02",
+              "title": "Concept & Planning",
+              "description": "Creating initial concepts and detailed plans."
+            },
+            {
+              "number": "03",
+              "title": "Design Development",
+              "description": "Refining designs with 3D visualizations and materials."
+            },
+            {
+              "number": "04",
+              "title": "Final Delivery",
+              "description": "Completed design with full documentation."
+            }
+          ]
+        },
+        "projectGallery": {
+          "sectionNumber": "04",
+          "labelFirst": "Project",
+          "labelSecond": "Gallery",
+          "viewMoreNumber": "01",
+          "viewMoreFirst": "View",
+          "viewMoreSecond": "More Projects",
+          "viewMoreHref": "/projects",
+          "images": {
+            "featured": {
+              "src": "/images/services/gallery1.webp",
+              "alt": "Contemporary luxury residence with landscaped gardens"
+            },
+            "living": {
+              "src": "/images/services/gallery2.webp",
+              "alt": "Elegant modern living room with natural light"
+            },
+            "kitchen": {
+              "src": "/images/services/residence1.webp",
+              "alt": "Contemporary kitchen and dining interior"
+            }
+          }
+        },
+        "relatedServices": {
+          "sectionNumber": "05",
+          "labelFirst": "Related",
+          "labelSecond": "Services",
+          "titleFirst": "Explore Other",
+          "titleHighlight": "Services",
+          "previousLabel": "Previous services",
+          "nextLabel": "Next services",
+          "groupLabel": "Go to service group",
+          "items": [
+            {
+              "title": "Interior Design",
+              "image": "/images/services/gallery1.webp",
+              "description": "Thoughtfully designed interiors for modern living.",
+              "href": "/services"
+            },
+            {
+              "title": "Landscape Design",
+              "image": "/images/services/gallery2.webp",
+              "description": "Beautiful outdoor spaces inspired by nature.",
+              "href": "/services"
+            },
+            {
+              "title": "Project Management",
+              "image": "/images/services/residence1.webp",
+              "description": "Expert coordination from concept to completion.",
+              "href": "/services"
+            },
+            {
+              "title": "Residential Design",
+              "image": "/images/services/project-detail.webp",
+              "description": "Timeless homes tailored to your lifestyle.",
+              "href": "/services"
+            },
+            {
+              "title": "Commercial Design",
+              "image": "/images/services/gallery2.webp",
+              "description": "Functional, refined spaces for modern businesses.",
+              "href": "/services"
+            },
+            {
+              "title": "Architectural Design",
+              "image": "/images/services/residence1.webp",
+              "description": "Distinctive architecture with purpose and character.",
+              "href": "/services"
+            }
+          ]
+        }
+      },
+      "testimonials": {
+        "intro": {
+          "image": "/images/testimonials/testimonials-bg.webp",
+          "eyebrow": "Client Testimonials",
+          "titleFirst": "What Our",
+          "titleHighlight": "Clients Say",
+          "description": "Stories from our clients who trusted Archex Architecture to bring their spaces to life. Their satisfaction inspires us to create more meaningful, functional and beautiful environments.",
+          "stats": [
+            {
+              "value": "100+",
+              "label": "Happy Clients"
+            },
+            {
+              "value": "4.9/5",
+              "label": "Average Rating"
+            },
+            {
+              "value": "98%",
+              "label": "Client Satisfaction"
+            }
+          ]
+        },
+        "reviews": {
+          "rating": 5,
+          "ratingLabel": "5 out of 5 stars",
+          "profileAltSuffix": "profile",
+          "items": [
+            {
+              "image": "/images/testimonials/residence1.webp",
+              "imageAlt": "Contemporary luxury residential architecture",
+              "quote": "Archex Architecture transformed our vision into a home that feels both luxurious and livable. Their attention to detail and design sense is truly exceptional.",
+              "name": "Rahul Mehta",
+              "role": "Homeowner",
+              "location": "New York",
+              "avatar": "/images/testimonials/avatar1.webp"
+            },
+            {
+              "image": "/images/testimonials/residence2.webp",
+              "imageAlt": "Warm contemporary living room interior",
+              "quote": "The team understood our lifestyle and created a space that perfectly balances aesthetics and functionality. Highly professional and creative throughout.",
+              "name": "Priya Sharma",
+              "role": "Homeowner",
+              "location": "California",
+              "avatar": "/images/testimonials/avatar2.webp"
+            },
+            {
+              "image": "/images/testimonials/residence3.webp",
+              "imageAlt": "Modern office interior with natural wood finishes",
+              "quote": "Working with Archex Architecture was a seamless experience. They delivered a workspace that reflects our brand and enhances productivity.",
+              "name": "Amit Kapoor",
+              "role": "Business Owner",
+              "location": "Texas",
+              "avatar": "/images/testimonials/avatar3.webp"
+            },
+            {
+              "image": "/images/testimonials/residence4.webp",
+              "imageAlt": "Modern office interior with natural wood finishes",
+              "quote": "Working with Archex Architecture was a seamless experience. They delivered a workspace that reflects our brand and enhances productivity.",
+              "name": "Amitl Kapoor",
+              "role": "Business Owner",
+              "location": "Texas",
+              "avatar": "/images/testimonials/avatar2.webp"
+            },
+            {
+              "image": "/images/testimonials/residence5.webp",
+              "imageAlt": "Modern office interior with natural wood finishes",
+              "quote": "Working with Archex Architecture was a seamless experience. They delivered a workspace that reflects our brand and enhances productivity.",
+              "name": "Amits Kapoor",
+              "role": "Business Owner",
+              "location": "Texas",
+              "avatar": "/images/testimonials/avatar3.webp"
+            },
+            {
+              "image": "/images/testimonials/residence6.webp",
+              "imageAlt": "Modern office interior with natural wood finishes",
+              "quote": "Working with Archex Architecture was a seamless experience. They delivered a workspace that reflects our brand and enhances productivity.",
+              "name": "Amiti Kapoor",
+              "role": "Business Owner",
+              "location": "Texas",
+              "avatar": "/images/testimonials/avatar1.webp"
+            },
+            {
+              "image": "/images/testimonials/residence7.webp",
+              "imageAlt": "Modern office interior with natural wood finishes",
+              "quote": "Working with Archex Architecture was a seamless experience. They delivered a workspace that reflects our brand and enhances productivity.",
+              "name": "Amitu Kapoor",
+              "role": "Business Owner",
+              "location": "Texas",
+              "avatar": "/images/testimonials/avatar3.webp"
+            },
+            {
+              "image": "/images/testimonials/residence8.webp",
+              "imageAlt": "Modern office interior with natural wood finishes",
+              "quote": "Working with Archex Architecture was a seamless experience. They delivered a workspace that reflects our brand and enhances productivity.",
+              "name": "Amite Kapoor",
+              "role": "Business Owner",
+              "location": "Texas",
+              "avatar": "/images/testimonials/avatar1.webp"
+            },
+            {
+              "image": "/images/testimonials/residence9.webp",
+              "imageAlt": "Modern office interior with natural wood finishes",
+              "quote": "Working with Archex Architecture was a seamless experience. They delivered a workspace that reflects our brand and enhances productivity.",
+              "name": "Amita Kapoor",
+              "role": "Business Owner",
+              "location": "Texas",
+              "avatar": "/images/testimonials/avatar2.webp"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "siteContent": {
+    "metadata": {
+      "title": "Archex Architecture",
+      "description": "Our dedicated team of designers works closely with you to understand your vision and bring it to life with thoughtful attention to detail. Whether it is transforming a single room or an entire home.",
+      "language": "en",
+      "icon": "/favicon.webp"
+    },
+    "shared": {
+      "logo": {
+        "src": "/images/logo.webp",
+        "alt": "Archex Architecture",
+        "homeHref": "/",
+        "homeAriaLabel": "Archex Home"
+      },
+      "pageHero": {
+        "image": "/images/page-header-bg.webp",
+        "imageAlt": "Elegant modern interior workspace with a comfortable chair and desk",
+        "breadcrumbAriaLabel": "Breadcrumb",
+        "homeLabel": "Home",
+        "homeHref": "/"
+      },
+      "navigation": {
+        "items": [
+          {
+            "name": "Home",
+            "href": "#home"
+          },
+          {
+            "name": "About",
+            "href": "#about-us"
+          },
+          {
+            "name": "Projects",
+            "href": "#projects"
+          },
+          {
+            "name": "Services",
+            "href": "#services",
+            "dropdown": true
+          },
+          {
+            "name": "Our Team",
+            "href": "#our-team"
+          },
+          {
+            "name": "Testimonials",
+            "href": "#testimonials"
+          },
+          {
+            "name": "FAQs",
+            "href": "#faqs"
+          }
+        ],
+        "contactLabel": "CONTACT",
+        "contactHref": "#contact",
+        "mobileContactLabel": "CONTACT US",
+        "mobileContactHref": "#contact",
+        "menuOpenLabel": "Open menu",
+        "menuCloseLabel": "Close menu",
+        "submenuTogglePrefix": "Toggle",
+        "mobileSubmenuPrefix": "— ",
+        "submenuToggleSuffix": "submenu"
+      },
+      "footer": {
+        "backgroundImage": "/images/service-1.webp",
+        "socialsHeading": "Follow Our Socials",
+        "socialLinks": [
+          {
+            "label": "Facebook",
+            "href": "https://facebook.com",
+            "icon": "facebook"
+          },
+          {
+            "label": "Dribbble",
+            "href": "https://dribbble.com",
+            "icon": "dribbble"
+          },
+          {
+            "label": "Instagram",
+            "href": "https://instagram.com",
+            "icon": "instagram"
+          }
+        ],
+        "informationHeading": "Information",
+        "informationLinks": [
+          {
+            "name": "About Our Company",
+            "href": "#about-us"
+          },
+          {
+            "name": "View Our Service",
+            "href": "#services"
+          },
+          {
+            "name": "Our Team",
+            "href": "#our-team"
+          },
+          {
+            "name": "Our Latest Projects",
+            "href": "#projects"
+          }
+        ],
+        "portfolioHeading": "Our Projects",
+        "portfolioLinks": [
+          {
+            "name": "Luxury Home Design",
+            "href": "#projects"
+          },
+          {
+            "name": "Residential Interior Design",
+            "href": "#projects"
+          },
+          {
+            "name": "Commercial Space Design",
+            "href": "#projects"
+          },
+          {
+            "name": "Residential Interior Design",
+            "href": "#projects"
+          },
+          {
+            "name": "Renovation And Restoration Design",
+            "href": "#projects"
+          }
+        ],
+        "contactHeading": "Contact Us",
+        "contacts": [
+          {
+            "href": "tel:+100000000000",
+            "label": "+1 00000000000",
+            "icon": "phone"
+          },
+          {
+            "href": "mailto:info@XYZ.com",
+            "label": "info@XYZ.com",
+            "icon": "mail"
+          },
+          {
+            "href": "https://maps.google.com/?q=Myslowice+Poland",
+            "label": "742 Evergreen Terrace,",
+            "secondLine": "62704, United States",
+            "icon": "map"
+          }
+        ],
+        "newsletterHeading": "Get The Latest Trending News",
+        "newsletterDescription": "Your Dream Space Starts Here Get Exclusive Design Straight Your Inbox!",
+        "newsletterPlaceholder": "Enter your email",
+        "newsletterInputLabel": "Your email address",
+        "newsletterButtonLabel": "Subscribe to newsletter",
+        "newsletterSuccess": "Thank you for subscribing!",
+        "copyright": "Copyright © 2026. All Rights Reserved. Powered By ",
+        "designBy": "Lestow."
+      }
+    },
+    "home": {
+      "hero": {
+        "slides": [
+          {
+            "eyebrow": "DISCOVER ARCHEX",
+            "title": ["CREATIVE", "UNIQUE DESIGN"],
+            "description": "Architecture viverra tristique justo duis vitaen damin neque nivam aestan the miss fermen.",
+            "image": "/images/hero1.webp",
+            "imageAlt": "Luxury architectural design",
+            "button": "Explore More",
+            "href": "#about-us"
+          },
+          {
+            "eyebrow": "MODERN ARCHITECTURE",
+            "title": ["INSPIRED", "BY NATURE"],
+            "description": "Creating timeless architectural spaces with elegant details and extraordinary experiences.",
+            "image": "/images/hero2.webp",
+            "imageAlt": "Luxury architectural design",
+            "button": "Discover Projects",
+            "href": "#projects"
+          },
+          {
+            "eyebrow": "DESIGN YOUR DREAM",
+            "title": ["BEAUTIFUL", "LIVING SPACES"],
+            "description": "We transform creative visions into exceptional spaces through innovative architectural design.",
+            "image": "/images/hero3.webp",
+            "imageAlt": "Luxury architectural design",
+            "button": "Our Services",
+            "href": "#services"
+          }
+        ]
+      },
+      "about": {
+        "backgroundImage": "/images/about-bg.webp",
+        "images": [
+          {
+            "src": "/images/about-1.webp",
+            "alt": "Luxury modern living room interior"
+          },
+          {
+            "src": "/images/about-2.webp",
+            "alt": "Beautiful contemporary interior design"
+          }
+        ],
+        "experienceValue": "15+",
+        "experienceLines": ["Years Of", "Experience"],
+        "eyebrow": "About Us",
+        "titleFirst": "Our passion for design, your",
+        "titleHighlight": "vision realized",
+        "description": "Our dedicated team of designers works closely with you to understand your vision and bring it to life with thoughtful attention to detail. Whether it's transforming a single room or an entire home.",
+        "features": ["creative expertise", "client-centered approach"],
+        "button": "Read More",
+        "href": "#about-us"
+      },
+      "projects": {
+        "eyebrow": "Our Projects",
+        "titleFirst": "Explore Our",
+        "titleHighlight": "Latest Projects",
+        "description": "Discover our exceptional architectural creations and thoughtfully designed spaces.",
+        "button": "View All Projects",
+        "href": "#projects",
+        "items": [
+          {
+            "title": "Modern Art Museum",
+            "location": "Florida",
+            "image": "/images/interior-4.webp",
+            "alt": "Modern Art Museum",
+            "href": "#projects"
+          },
+          {
+            "title": "Dark Brown Tower",
+            "location": "Victoria",
+            "image": "/images/service-3.webp",
+            "alt": "Dark Brown Tower",
+            "href": "#projects"
+          },
+          {
+            "title": "Private Modern Villa",
+            "location": "New York",
+            "image": "/images/service-2.webp",
+            "alt": "Private Modern Villa",
+            "href": "#projects"
+          },
+          {
+            "title": "Luxury Living Space",
+            "location": "California",
+            "image": "/images/service-1.webp",
+            "alt": "Luxury Living Space",
+            "href": "#projects"
+          },
+          {
+            "title": "Contemporary Residence",
+            "location": "London",
+            "image": "/images/interior-3.webp",
+            "alt": "Contemporary Residence",
+            "href": "#projects"
+          }
+        ]
+      },
+      "whyChooseUs": {
+        "eyebrow": "Why Choose Us",
+        "titleFirst": "A behind the scenes look",
+        "titleHighlight": "at our agency",
+        "description": "From concept to completion, discover how we bring your vision to life with innovation and expert craftsmanship.",
+        "features": [
+          {
+            "icon": "LayoutDashboard",
+            "title": "Tailored Design Solutions",
+            "description": "Personalized interiors designed around your lifestyle."
+          },
+          {
+            "icon": "ClipboardCheck",
+            "title": "Seamless Project Management",
+            "description": "From concept to completion, we handle every detail."
+          },
+          {
+            "icon": "Users",
+            "title": "Client-Centered Collaboration",
+            "description": "Your vision and ideas guide every design decision."
+          }
+        ],
+        "gallery": [
+          {
+            "src": "/images/interior-1.webp",
+            "alt": "Luxury modern living room",
+            "className": "gallery-one"
+          },
+          {
+            "src": "/images/interior-2.webp",
+            "alt": "Contemporary architectural interior",
+            "className": "gallery-two"
+          },
+          {
+            "src": "/images/interior-3.webp",
+            "alt": "Elegant modern living space",
+            "className": "gallery-three"
+          },
+          {
+            "src": "/images/interior-4.webp",
+            "alt": "Minimalist interior design",
+            "className": "gallery-four"
+          }
+        ]
+      },
+      "services": {
+        "eyebrow": "Our Services",
+        "titleFirst": "Innovative design services",
+        "titleHighlight": "for every need",
+        "description": "We offer a range of bespoke interior design services tailored to your unique needs. From concept development to final installation.",
+        "button": "See All Services",
+        "href": "#services",
+        "exploreLabel": "Explore Service",
+        "items": [
+          {
+            "id": "01",
+            "title": "Residential Interior Design",
+            "description": "We create personalized living spaces that reflect your style and functional needs.",
+            "image": "/images/service-1.webp",
+            "alt": "Residential Interior Design",
+            "href": "#services"
+          },
+          {
+            "id": "02",
+            "title": "Commercial Interior Design",
+            "description": "Enhancing business environments with professional, functional, and aesthetic appeal.",
+            "image": "/images/service-2.webp",
+            "alt": "Commercial Interior Design",
+            "href": "#services"
+          },
+          {
+            "id": "03",
+            "title": "Furniture And Decor Selection",
+            "description": "Our experts help you choose the perfect furniture and decor to complement your style.",
+            "image": "/images/service-3.webp",
+            "alt": "Furniture And Decor Selection",
+            "href": "#services"
+          }
+        ]
+      },
+      "team": {
+        "eyebrow": "Our Team",
+        "titleFirst": "Meet Our",
+        "titleHighlight": "Creative Team",
+        "description": "The talented people behind our exceptional designs.",
+        "profileAriaPrefix": "View",
+        "profileAriaSuffix": "'s profile",
+        "socialAriaSuffixes": {
+          "instagram": "Instagram",
+          "twitter": "X",
+          "facebook": "Facebook"
+        },
+        "members": [
+          {
+            "name": "Harry R. Blackston",
+            "role": "Co-Founder & CEO",
+            "image": "/images/team-1.webp",
+            "alt": "Harry R. Blackston",
+            "instagram": "https://www.instagram.com/",
+            "twitter": "https://twitter.com/",
+            "facebook": "https://www.facebook.com/",
+            "href": "#our-team"
+          },
+          {
+            "name": "Alexa Brook",
+            "role": "Human Resources Manager",
+            "image": "/images/team-2.webp",
+            "alt": "Alexa Brook",
+            "instagram": "https://www.instagram.com/",
+            "twitter": "https://twitter.com/",
+            "facebook": "https://www.facebook.com/",
+            "href": "#our-team"
+          },
+          {
+            "name": "Suzen Hilly",
+            "role": "Civil Engineering",
+            "image": "/images/team-3.webp",
+            "alt": "Suzen Hilly",
+            "instagram": "https://www.instagram.com/",
+            "twitter": "https://twitter.com/",
+            "facebook": "https://www.facebook.com/",
+            "href": "#our-team"
+          }
+        ]
+      },
+      "testimonials": {
+        "eyebrow": "Client Testimonials",
+        "titleFirst": "Trusted by thousand of",
+        "titleHighlight": "people & companies.",
+        "rating": "4.82",
+        "reviewsLabel": "2,488 reviews",
+        "imageAlt": "Interior design project",
+        "items": [
+          {
+            "image": "/images/service-1.webp",
+            "name": "Arlene McCoy",
+            "role": "Co Founder",
+            "avatar": "/images/avatar2.webp",
+            "rating": 5,
+            "review": "I couldn't be happier with the transformation of my home! From our very first consultation, the team took the time to understand my vision and preferences."
+          },
+          {
+            "image": "/images/service-2.webp",
+            "name": "Leslie Alexander",
+            "role": "Business Owner",
+            "avatar": "/images/avatar3.webp",
+            "rating": 5,
+            "review": "An absolutely wonderful experience! Their creativity, attention to detail, and professionalism transformed our space into something truly special."
+          },
+          {
+            "image": "/images/service-3.webp",
+            "name": "Cody Fisher",
+            "role": "Homeowner",
+            "avatar": "/images/avatar2.webp",
+            "rating": 5,
+            "review": "The entire design process was seamless. The team understood exactly what we wanted and delivered a beautiful interior beyond our expectations."
+          }
+        ],
+        "ratingStars": 5
+      },
+      "blog": {
+        "eyebrow": "Our Blog",
+        "titleFirst": "Latest News &",
+        "titleHighlight": "Design Insights",
+        "button": "View All Blogs",
+        "href": "/blog",
+        "readMoreLabel": "Read More",
+        "readAriaPrefix": "Read",
+        "items": [
+          {
+            "title": "How Does One Go About a Buying Furniture?",
+            "image": "/images/about-1.webp",
+            "alt": "How Does One Go About a Buying Furniture?",
+            "category": "Interior Design",
+            "date": "December 04, 2026",
+            "href": "/blog"
+          },
+          {
+            "title": "Innovative Décor Ideas Shaping Homes Today",
+            "image": "/images/about-2.webp",
+            "alt": "Innovative Décor Ideas Shaping Homes Today",
+            "category": "Home Decor",
+            "date": "November 28, 2026",
+            "href": "/blog"
+          },
+          {
+            "title": "Design Industry Updates You Should Know About",
+            "image": "/images/service-3.webp",
+            "alt": "Design Industry Updates You Should Know About",
+            "category": "Architecture",
+            "date": "November 20, 2026",
+            "href": "/blog"
+          }
+        ]
+      },
+      "faq": {
+        "eyebrow": "Asked Question",
+        "titleFirst": "Have your any question look",
+        "titleHighlight": "here now",
+        "description": "Nostra turma dedicata consilium arctius operatur ut visionem tuam intelligat et eam ad vitam adducat cum magna cura in singula",
+        "image": "/images/interior-4.webp",
+        "imageAlt": "Luxury modern kitchen interior",
+        "items": [
+          {
+            "question": "What is the typical process for starting a design project?",
+            "answer": "Our process starts with a consultation to discuss your vision, followed by planning, design presentation, and implementation to achieve your ideal space."
+          },
+          {
+            "question": "How long does a typical interior design project take?",
+            "answer": "The timeline depends on the size and complexity of your project. After understanding your requirements, we provide a clear timeline covering planning, design, and execution."
+          },
+          {
+            "question": "Can I incorporate my existing furniture into the new design?",
+            "answer": "Absolutely! We can incorporate your existing furniture and favourite decor pieces into the new design while creating a cohesive and beautiful space."
+          },
+          {
+            "question": "What should I expect during the design consultation?",
+            "answer": "During the consultation, we discuss your lifestyle, preferences, budget, ideas, and project requirements to create a design plan that reflects your vision."
+          }
+        ]
+      },
+      "contact": {
+        "image": "/images/contact-us-image.webp",
+        "imageAlt": "Modern luxury kitchen interior design",
+        "eyebrow": "Contact Form",
+        "titleFirst": "We would love to hear",
+        "titleHighlight": "from you",
+        "description": "Your email address will not be published. Required fields are marked",
+        "fields": [
+          {
+            "name": "name",
+            "type": "text",
+            "placeholder": "Name*",
+            "ariaLabel": "Name",
+            "required": true
+          },
+          {
+            "name": "email",
+            "type": "email",
+            "placeholder": "Email Address*",
+            "ariaLabel": "Email Address",
+            "required": true
+          },
+          {
+            "name": "phone",
+            "type": "tel",
+            "placeholder": "Your Phone",
+            "ariaLabel": "Your Phone",
+            "required": false
+          },
+          {
+            "name": "message",
+            "type": "textarea",
+            "placeholder": "Your Message",
+            "ariaLabel": "Your Message",
+            "required": false
+          }
+        ],
+        "submitLabel": "Submit",
+        "successMessage": "Form UI is ready. Connect your backend to receive messages.",
+        "requiredMarker": "*"
+      }
+    },
+    "pages": {
+      "heroes": {
+        "about": {
+          "title": "About Us",
+          "breadcrumb": ["About Us"]
+        },
+        "blog": {
+          "title": "Our blog",
+          "breadcrumb": ["Blog"]
+        },
+        "blogDetails": {
+          "title": "Blog Details",
+          "breadcrumb": ["Blog Details", "Blog"]
+        },
+        "contact": {
+          "title": "Contact Us",
+          "breadcrumb": ["Contact Us"]
+        },
+        "team": {
+          "title": "Our Team",
+          "breadcrumb": ["Our Team"]
+        },
+        "projects": {
+          "title": "Projects",
+          "breadcrumb": ["Projects"]
+        },
+        "projectsDetail": {
+          "title": "Projects Details",
+          "breadcrumb": ["Projects", "Project Details"]
+        },
+        "services": {
+          "title": "Our Services",
+          "breadcrumb": ["Our Services"]
+        },
+        "servicesDetail": {
+          "title": "Service Details",
+          "breadcrumb": ["Our Services", "Service Details"]
+        }
+      },
+      "aboutUs": {
+        "features": [
+          {
+            "id": "01",
+            "title": "Reasonable Prices",
+            "description": "We produce furniture to fulfill needs of all people and offer it at affordable prices.",
+            "icon": "dollar"
+          },
+          {
+            "id": "02",
+            "title": "Exclusive Design",
+            "description": "Mixture of imagination, experience and professionalism is the secret of our design!",
+            "icon": "arrow"
+          },
+          {
+            "id": "03",
+            "title": "Professional Team",
+            "description": "We are proud of our amicable, professional and always developing team!",
+            "icon": "users"
+          }
+        ],
+        "materials": {
+          "image": "/images/service-3.webp",
+          "imageAlt": "Luxury modern living room with an elegant open kitchen",
+          "label": "Best Selling Finishes",
+          "titleFirst": "We use materials only from personally",
+          "titleHighlight": "verified suppliers",
+          "description": "Gloss, matte wood texture, 200+ colors to choose from. Environmentally friendly materials, all certificates are available.",
+          "button": "Discover Our Quality",
+          "href": "/about-us",
+          "sideImage": "/images/interior-2.webp",
+          "sideImageAlt": "Beautiful luxury interior with a large circular ocean-facing window",
+          "backgroundTexture": "/images/architecture-pattern.webp"
+        }
+      },
+      "contactMap": {
+        "eyebrow": "Our Contact",
+        "title": "Get in touch with us",
+        "description": "Get in touch to discuss your employee wellbeing needs today. Please give us a call, drop us an email or fill out the contact form and we'll get back to you.",
+        "mapTitle": "Google Maps - New York",
+        "mapSrc": "https://www.google.com/maps?q=New+York,+NY,+USA&output=embed"
+      },
+      "team": {
+        "eyebrow": "Our Team",
+        "titleFirst": "Meet Our",
+        "titleHighlight": "Creative Team",
+        "description": "The talented people behind our exceptional designs.",
+        "profileAriaPrefix": "View",
+        "profileAriaSuffix": "'s profile",
+        "socialAriaSuffixes": {
+          "instagram": "Instagram",
+          "twitter": "X",
+          "facebook": "Facebook"
+        },
+        "members": [
+          {
+            "name": "Harry R. Blackston",
+            "role": "Co-Founder & CEO",
+            "image": "/images/team-1.webp",
+            "alt": "Harry R. Blackston",
+            "instagram": "https://www.instagram.com/",
+            "twitter": "https://twitter.com/",
+            "facebook": "https://www.facebook.com/"
+          },
+          {
+            "name": "Alexa Brook",
+            "role": "Human Resources Manager",
+            "image": "/images/team-2.webp",
+            "alt": "Alexa Brook",
+            "instagram": "https://www.instagram.com/",
+            "twitter": "https://twitter.com/",
+            "facebook": "https://www.facebook.com/"
+          },
+          {
+            "name": "Suzen Hilly",
+            "role": "Civil Engineering",
+            "image": "/images/team-3.webp",
+            "alt": "Suzen Hilly",
+            "instagram": "https://www.instagram.com/",
+            "twitter": "https://twitter.com/",
+            "facebook": "https://www.facebook.com/"
+          },
+          {
+            "name": "Harry R. Blackston",
+            "role": "Co-Founder & CEO",
+            "image": "/images/team-1.webp",
+            "alt": "Harry R. Blackston",
+            "instagram": "https://www.instagram.com/",
+            "twitter": "https://twitter.com/",
+            "facebook": "https://www.facebook.com/"
+          },
+          {
+            "name": "Alexa Brook",
+            "role": "Human Resources Manager",
+            "image": "/images/team-2.webp",
+            "alt": "Alexa Brook",
+            "instagram": "https://www.instagram.com/",
+            "twitter": "https://twitter.com/",
+            "facebook": "https://www.facebook.com/"
+          },
+          {
+            "name": "Suzen Hilly",
+            "role": "Civil Engineering",
+            "image": "/images/team-3.webp",
+            "alt": "Suzen Hilly",
+            "instagram": "https://www.instagram.com/",
+            "twitter": "https://twitter.com/",
+            "facebook": "https://www.facebook.com/"
+          }
+        ],
+        "previousLabel": "Previous page",
+        "nextLabel": "Next page",
+        "goToPagePrefix": "Go to page",
+        "pageInfoPrefix": "Showing",
+        "pageInfoSuffix": "Team Members",
+        "pageInfoRangeSeparator": " - ",
+        "pageInfoOf": "of"
+      },
+      "projects": {
+        "eyebrow": "Our Projects",
+        "titleFirst": "Explore Our",
+        "titleHighlight": "Latest Projects",
+        "description": "Discover our exceptional architectural creations and thoughtfully designed spaces.",
+        "previousLabel": "Previous page",
+        "nextLabel": "Next page",
+        "goToPagePrefix": "Go to page",
+        "pageInfoPrefix": "Showing",
+        "pageInfoSuffix": "Projects",
+        "items": [
+          {
+            "title": "Modern Art Museum",
+            "location": "Florida",
+            "image": "/images/interior-4.webp",
+            "alt": "Modern Art Museum",
+            "href": "/projects/project-details"
+          },
+          {
+            "title": "Dark Brown Tower",
+            "location": "Victoria",
+            "image": "/images/service-3.webp",
+            "alt": "Dark Brown Tower",
+            "href": "/projects/project-details"
+          },
+          {
+            "title": "Private Modern Villa",
+            "location": "New York",
+            "image": "/images/service-2.webp",
+            "alt": "Private Modern Villa",
+            "href": "/projects/project-details"
+          },
+          {
+            "title": "Luxury Living Space",
+            "location": "California",
+            "image": "/images/service-1.webp",
+            "alt": "Luxury Living Space",
+            "href": "/projects/project-details"
+          },
+          {
+            "title": "Contemporary Residence",
+            "location": "London",
+            "image": "/images/interior-3.webp",
+            "alt": "Contemporary Residence",
+            "href": "/projects/project-details"
+          },
+          {
+            "title": "Contemporary Residence",
+            "location": "London",
+            "image": "/images/about-1.webp",
+            "alt": "Contemporary Residence",
+            "href": "/projects/project-details"
+          }
+        ],
+        "pageInfoRangeSeparator": " - ",
+        "pageInfoOf": "of"
+      },
+      "services": {
+        "previousLabel": "Previous page",
+        "nextLabel": "Next page",
+        "goToPagePrefix": "Go to page",
+        "pageInfoPrefix": "Showing",
+        "pageInfoSuffix": "Services",
+        "exploreLabel": "Explore Service",
+        "items": [
+          {
+            "id": "01",
+            "title": "Residential Interior Design",
+            "description": "We create personalized living spaces that reflect your style and functional needs.",
+            "image": "/images/service-1.webp",
+            "alt": "Residential Interior Design",
+            "href": "/services/service-details"
+          },
+          {
+            "id": "02",
+            "title": "Commercial Interior Design",
+            "description": "Enhancing business environments with professional, functional, and aesthetic appeal.",
+            "image": "/images/service-2.webp",
+            "alt": "Commercial Interior Design",
+            "href": "/services/service-details"
+          },
+          {
+            "id": "03",
+            "title": "Furniture And Decor Selection",
+            "description": "Our experts help you choose the perfect furniture and decor to complement your style.",
+            "image": "/images/service-3.webp",
+            "alt": "Furniture And Decor Selection",
+            "href": "/services/service-details"
+          },
+          {
+            "id": "01",
+            "title": "Residential Interior Design",
+            "description": "We create personalized living spaces that reflect your style and functional needs.",
+            "image": "/images/service-1.webp",
+            "alt": "Residential Interior Design",
+            "href": "/services/service-details"
+          },
+          {
+            "id": "02",
+            "title": "Commercial Interior Design",
+            "description": "Enhancing business environments with professional, functional, and aesthetic appeal.",
+            "image": "/images/service-2.webp",
+            "alt": "Commercial Interior Design",
+            "href": "/services/service-details"
+          },
+          {
+            "id": "03",
+            "title": "Furniture And Decor Selection",
+            "description": "Our experts help you choose the perfect furniture and decor to complement your style.",
+            "image": "/images/service-3.webp",
+            "alt": "Furniture And Decor Selection",
+            "href": "/services/service-details"
+          }
+        ],
+        "pageInfoRangeSeparator": " - ",
+        "pageInfoOf": "of"
+      },
+      "blog": {
+        "items": [
+          {
+            "title": "How Does One Go About a Buying Furniture?",
+            "image": "/images/about-1.webp",
+            "alt": "How Does One Go About a Buying Furniture?",
+            "category": "Interior Design",
+            "date": "December 04, 2026",
+            "href": "/blog/blog-details"
+          },
+          {
+            "title": "Innovative Décor Ideas Shaping Homes Today",
+            "image": "/images/about-2.webp",
+            "alt": "Innovative Décor Ideas Shaping Homes Today",
+            "category": "Home Decor",
+            "date": "November 28, 2026",
+            "href": "/blog/blog-details"
+          },
+          {
+            "title": "Design Industry Updates You Should Know About",
+            "image": "/images/service-3.webp",
+            "alt": "Design Industry Updates You Should Know About",
+            "category": "Architecture",
+            "date": "November 20, 2026",
+            "href": "/blog/blog-details"
+          },
+          {
+            "title": "How Does One Go About a Buying Furniture?",
+            "image": "/images/about-1.webp",
+            "alt": "How Does One Go About a Buying Furniture?",
+            "category": "Interior Design",
+            "date": "December 04, 2026",
+            "href": "/blog/blog-details"
+          },
+          {
+            "title": "Innovative Décor Ideas Shaping Homes Today",
+            "image": "/images/about-2.webp",
+            "alt": "Innovative Décor Ideas Shaping Homes Today",
+            "category": "Home Decor",
+            "date": "November 28, 2026",
+            "href": "/blog/blog-details"
+          },
+          {
+            "title": "Design Industry Updates You Should Know About",
+            "image": "/images/service-3.webp",
+            "alt": "Design Industry Updates You Should Know About",
+            "category": "Architecture",
+            "date": "November 20, 2026",
+            "href": "/blog/blog-details"
+          }
+        ],
+        "readMoreLabel": "Read More",
+        "readAriaPrefix": "Read",
+        "previousLabel": "Previous page",
+        "nextLabel": "Next page",
+        "goToPagePrefix": "Go to page",
+        "pageInfoPrefix": "Showing",
+        "pageInfoSuffix": "Blogs",
+        "pageInfoRangeSeparator": " - ",
+        "pageInfoOf": "of"
+      },
+      "blogDetails": {
+        "image": "/images/service-2.webp",
+        "imageAlt": "Luxury modern living room with elegant furniture and warm wooden interiors",
+        "paragraphs": [
+          "In today's world, maximizing small spaces has become an essential skill for interior designers and homeowners alike. Whether you're dealing with a compact apartment, a tiny home, or a cozy corner in a larger space, smart design choices can transform your area into a functional, stylish, and comfortable haven.",
+          "Invest in furniture pieces that serve more than one purpose. A sofa bed, a storage ottoman, or a dining table that doubles as a desk are perfect examples. Foldable and extendable furniture can also save space when not in use, ensuring your room remains clutter-free."
+        ],
+        "quote": "Small spaces are an opportunity, not a limitation. With smart design, multifunctional furniture, and clever use of light and storage, even the coziest areas can feel spacious and stylish. Maximize every inch and let creativity transform your compact living into a masterpiece!",
+        "middleParagraph": "Maximizing small spaces is all about balance: blending style, functionality, and creativity. By incorporating these smart design principles, you can turn even the tiniest area into a versatile, beautiful space that reflects your personality and meets your needs.",
+        "heading": "Maximizing Small Spaces with Smart Design",
+        "headingDescription": "Maximize small spaces with smart design by using multifunctional furniture, vertical storage, and light color palettes. Incorporate mirrors, strategic lighting, and minimalist decor to create a functional, stylish, and spacious feel.",
+        "points": [
+          {
+            "title": "Multi-Functional Furniture:",
+            "description": "Opt for pieces like sofa beds or storage ottomans that serve dual purposes."
+          },
+          {
+            "title": "Vertical Space Utilization:",
+            "description": "Use wall-mounted shelves and tall cabinets to maximize height and save floor space."
+          },
+          {
+            "title": "Strategic Lighting and Mirrors:",
+            "description": "Amplify natural light and use mirrors to create an illusion of more space."
+          },
+          {
+            "title": "Hidden and Smart Storage:",
+            "description": "Incorporate under-bed storage, built-in cabinets, and creative hidden compartments."
+          },
+          {
+            "title": "Minimalist Design:",
+            "description": "Keep spaces uncluttered with essential furniture and neutral color palettes."
+          }
+        ],
+        "finalParagraph": "Interior design transforms spaces by blending aesthetics and functionality. Thoughtful layouts, colors, and decor create beautiful, practical environments tailored to individual needs.",
+        "tagsLabel": "Tags:",
+        "tags": [
+          {
+            "label": "Furniture",
+            "href": "/blog/tag/furniture"
+          },
+          {
+            "label": "Lighting",
+            "href": "/blog/tag/lighting"
+          },
+          {
+            "label": "Storage",
+            "href": "/blog/tag/storage"
+          }
+        ],
+        "shareAriaPrefix": "Share on",
+        "socialLinks": [
+          {
+            "name": "Facebook",
+            "href": "https://facebook.com",
+            "icon": "facebook"
+          },
+          {
+            "name": "LinkedIn",
+            "href": "https://linkedin.com",
+            "icon": "linkedin"
+          },
+          {
+            "name": "Instagram",
+            "href": "https://instagram.com",
+            "icon": "instagram"
+          },
+          {
+            "name": "Twitter",
+            "href": "https://twitter.com",
+            "icon": "twitter"
+          }
+        ],
+        "quoteMark": "“"
+      },
+      "projectDetails": {
+        "image": "/images/interior-3.webp",
+        "imageAlt": "Completed luxury residential interior project",
+        "sidebarImage": "/images/service-3.webp",
+        "sidebarImageAlt": "Interior design consultant",
+        "helpTitle": "How Can We Help",
+        "helpDescription": "If you need any help, please feel free to contact us.",
+        "phoneHref": "tel:+100000000000",
+        "phoneLabel": "+1 000 000 0000",
+        "emailHref": "mailto:info@XYZ.com",
+        "emailLabel": "info@XYZ.com",
+        "details": [
+          {
+            "icon": "calendar",
+            "label": "Project Date:",
+            "value": "15 November, 2024"
+          },
+          {
+            "icon": "clock",
+            "label": "Project Duration:",
+            "value": "12 Hours / Week"
+          },
+          {
+            "icon": "check",
+            "label": "Category:",
+            "value": "Residential Interior Renovation"
+          },
+          {
+            "icon": "user",
+            "label": "Client / Company:",
+            "value": "Luxe Interiors"
+          },
+          {
+            "icon": "map",
+            "label": "Project Location:",
+            "value": "789 Maple Avenue, Design City"
+          }
+        ],
+        "informationTitle": "Project information",
+        "informationParagraphs": [
+          "This project involved a complete transformation of the space to align with the client's vision for a modern, functional, and aesthetically pleasing interior. Our team focused on integrating custom elements, maximizing space, and ensuring every detail enhanced both style and practicality. The result is a beautifully designed area that reflects the client's unique taste and lifestyle.",
+          "In this project, we aimed to create a harmonious blend of elegance and functionality, tailored specifically to the client's preferences. Every aspect, from material selection to color schemes, was carefully curated to enhance the space's ambiance and utility. Our goal was to craft a warm, inviting environment that reflects a sophisticated design philosophy while catering to everyday needs. The project stands as a testament to our commitment to delivering high-quality, personalized interior solutions."
+        ],
+        "highlightsTitle": "Design highlights",
+        "highlightsDescription": "This section showcases the standout elements of the project, featuring unique design choices, custom-made pieces, and innovative solutions tailored to enhance both style and functionality. From carefully selected finishes to lighting arrangements, each detail has been meticulously crafted to bring out the best in the space and align with the client's vision.",
+        "highlights": [
+          "Custom cabinetry was designed to maximize storage while maintaining a sleek, modern look.",
+          "Ambient lighting was strategically placed to enhance the mood and highlight key areas.",
+          "Textures and finishes were carefully chosen to add depth and warmth to each room.",
+          "A neutral color palette was accented with bold elements for a balanced, timeless feel.",
+          "High-quality materials were used throughout to ensure durability and elegance in every detail."
+        ],
+        "galleryTitle": "Project gallery",
+        "galleryImages": [
+          {
+            "src": "/images/service-1.webp",
+            "alt": "Luxury interior floral decoration"
+          },
+          {
+            "src": "/images/service-2.webp",
+            "alt": "Modern dark interior design"
+          },
+          {
+            "src": "/images/about-1.webp",
+            "alt": "Contemporary living room interior"
+          },
+          {
+            "src": "/images/about-2.webp",
+            "alt": "Luxury kitchen and dining interior"
+          }
+        ]
+      }
+    }
+  }
+}
