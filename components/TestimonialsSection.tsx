@@ -20,6 +20,7 @@ import "swiper/css";
 import "swiper/css/effect-fade";
 import "swiper/css/pagination";
 import { siteContent } from "@/data";
+import { useIsHydrated } from "@/components/useIsHydrated";
 
 const fadeUp = {
   hidden: {
@@ -36,9 +37,48 @@ const fadeUp = {
   },
 };
 
+type Testimonial = (typeof siteContent.home.testimonials.items)[number];
+
+function TestimonialDetails({ item }: { item: Testimonial }) {
+  return (
+    <div className="flex flex-col">
+      <div className="mb-6 flex items-center gap-[5px]">
+        {Array.from({ length: item.rating }).map((_, index) => (
+          <Star
+            key={index}
+            size={19}
+            fill="#382C26"
+            strokeWidth={1}
+            className="text-[#382C26] transition-transform duration-300 hover:scale-125"
+          />
+        ))}
+      </div>
+      <p className="mb-10 max-w-[590px] text-[15px] leading-[2.1] text-[#343a38] sm:text-[16px] lg:text-[16px]">
+        {item.review}
+      </p>
+      <div className="flex items-center gap-4">
+        <div className="relative h-[62px] w-[62px] shrink-0 overflow-hidden rounded-full border-2 border-white shadow-sm">
+          <Image
+            src={item.avatar}
+            alt={item.name}
+            fill
+            sizes="62px"
+            className="object-cover transition-transform duration-500 hover:scale-110"
+          />
+        </div>
+        <div>
+          <h3 className="text-[17px] font-bold text-[#382C26]">{item.name}</h3>
+          <p className="mt-1 text-[14px] text-[#707572]">{item.role}</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 export default function TestimonialsSection() {
   const testimonials = siteContent.home.testimonials.items;
   const testimonialContent = siteContent.home.testimonials;
+  const isHydrated = useIsHydrated();
   return (
     <section
       id="testimonials"
@@ -57,41 +97,53 @@ export default function TestimonialsSection() {
           transition={{ duration: 1 }}
           className="group relative min-h-[360px] overflow-hidden sm:min-h-[480px] lg:min-h-[627px]"
         >
-          <Swiper
-            modules={[Autoplay, EffectFade]}
-            effect="fade"
-            fadeEffect={{
-              crossFade: true,
-            }}
-            slidesPerView={1}
-            loop={true}
-            speed={1200}
-            allowTouchMove={false}
-            autoplay={{
-              delay: 4500,
-              disableOnInteraction: false,
-              pauseOnMouseEnter: true,
-            }}
-            className="testimonial-image-swiper absolute inset-0 h-full w-full"
-          >
-            {testimonials.map((item, index) => (
-              <SwiperSlide key={index}>
-                <div className="relative h-full w-full overflow-hidden">
-                  <Image
-                    src={item.image}
-                    alt={testimonialContent.imageAlt}
-                    fill
-                    priority={index === 0}
-                    sizes="(max-width: 1024px) 100vw, 50vw"
-                    className="object-cover transition-transform duration-[6000ms] ease-out hover:scale-105"
-                  />
-
-                  {/* IMAGE OVERLAY */}
-                  <div className="absolute inset-0 bg-black/[0.08]" />
-                </div>
-              </SwiperSlide>
-            ))}
-          </Swiper>
+          {isHydrated ? (
+            <Swiper
+              modules={[Autoplay, EffectFade]}
+              effect="fade"
+              fadeEffect={{
+                crossFade: true,
+              }}
+              slidesPerView={1}
+              loop={true}
+              speed={1200}
+              allowTouchMove={false}
+              autoplay={{
+                delay: 4500,
+                disableOnInteraction: false,
+                pauseOnMouseEnter: true,
+              }}
+              className="testimonial-image-swiper absolute inset-0 h-full w-full"
+            >
+              {testimonials.map((item, index) => (
+                <SwiperSlide key={index}>
+                  <div className="relative h-full w-full overflow-hidden">
+                    <Image
+                      src={item.image}
+                      alt={testimonialContent.imageAlt}
+                      fill
+                      priority={index === 0}
+                      sizes="(max-width: 1024px) 100vw, 50vw"
+                      className="object-cover transition-transform duration-[6000ms] ease-out hover:scale-105"
+                    />
+                    <div className="absolute inset-0 bg-black/[0.08]" />
+                  </div>
+                </SwiperSlide>
+              ))}
+            </Swiper>
+          ) : (
+            <div className="absolute inset-0">
+              <Image
+                src={testimonials[0].image}
+                alt={testimonialContent.imageAlt}
+                fill
+                priority
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                className="object-cover"
+              />
+              <div className="absolute inset-0 bg-black/[0.08]" />
+            </div>
+          )}
 
           {/* IMAGE BOTTOM DECORATION */}
           <div className="pointer-events-none absolute inset-x-0 bottom-0 z-10 h-24 bg-gradient-to-t from-black/15 to-transparent" />
@@ -149,81 +201,40 @@ export default function TestimonialsSection() {
           {/* TESTIMONIAL SLIDER */}
           {/* ================================= */}
 
-          <Swiper
-            modules={[Autoplay, EffectFade, Pagination]}
-            effect="fade"
-            fadeEffect={{
-              crossFade: true,
-            }}
-            slidesPerView={1}
-            loop={true}
-            speed={900}
-            autoplay={{
-              delay: 4500,
-              disableOnInteraction: false,
-              pauseOnMouseEnter: true,
-            }}
-            pagination={{
-              clickable: true,
-              el: ".testimonial-pagination",
-              bulletClass: "testimonial-bullet",
-              bulletActiveClass: "testimonial-bullet-active",
-            }}
-            className="testimonial-content-swiper relative z-10 w-full"
-          >
-            {testimonials.map((item, index) => (
-              <SwiperSlide key={index}>
-                <div className="flex flex-col">
-
-                  {/* STAR RATING */}
-                  <div className="mb-6 flex items-center gap-[5px]">
-                    {Array.from({
-                      length: item.rating,
-                    }).map((_, index) => (
-                      <Star
-                        key={index}
-                        size={19}
-                        fill="#382C26"
-                        strokeWidth={1}
-                        className="text-[#382C26] transition-transform duration-300 hover:scale-125"
-                      />
-                    ))}
-                  </div>
-
-                  {/* REVIEW */}
-                  <p className="mb-10 max-w-[590px] text-[15px] leading-[2.1] text-[#343a38] sm:text-[16px] lg:text-[16px]">
-                    {item.review}
-                  </p>
-
-                  {/* CLIENT PROFILE */}
-                  <div className="flex items-center gap-4">
-
-                    <div className="relative h-[62px] w-[62px] shrink-0 overflow-hidden rounded-full border-2 border-white shadow-sm">
-                      <Image
-                        src={item.avatar}
-                        alt={item.name}
-                        fill
-                        sizes="62px"
-                        className="object-cover transition-transform duration-500 hover:scale-110"
-                      />
-                    </div>
-
-                    <div>
-                      <h3 className="text-[17px] font-bold text-[#382C26]">
-                        {item.name}
-                      </h3>
-
-                      <p className="mt-1 text-[14px] text-[#707572]">
-                        {item.role}
-                      </p>
-                    </div>
-
-                  </div>
-
-                </div>
-              </SwiperSlide>
-            ))}
-          </Swiper>
+          {isHydrated ? (
+            <Swiper
+              modules={[Autoplay, EffectFade, Pagination]}
+              effect="fade"
+              fadeEffect={{
+                crossFade: true,
+              }}
+              slidesPerView={1}
+              loop={true}
+              speed={900}
+              autoplay={{
+                delay: 4500,
+                disableOnInteraction: false,
+                pauseOnMouseEnter: true,
+              }}
+              pagination={{
+                clickable: true,
+                el: ".testimonial-pagination",
+                bulletClass: "testimonial-bullet",
+                bulletActiveClass: "testimonial-bullet-active",
+              }}
+              className="testimonial-content-swiper relative z-10 w-full"
+            >
+              {testimonials.map((item, index) => (
+                <SwiperSlide key={index}>
+                  <TestimonialDetails item={item} />
+                </SwiperSlide>
+              ))}
+            </Swiper>
+          ) : (
+            <div className="relative z-10 w-full">
+              <TestimonialDetails item={testimonials[0]} />
+            </div>
+          )}
 
           {/* SLIDER PAGINATION */}
           <div className="testimonial-pagination relative z-10 mt-6 flex items-center gap-2" />

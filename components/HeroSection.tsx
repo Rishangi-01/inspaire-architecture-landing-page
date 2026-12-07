@@ -1,22 +1,24 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Autoplay, EffectFade, Pagination } from "swiper/modules";
 
 import { motion, AnimatePresence } from "framer-motion";
 import { siteContent } from "@/data";
+import { useIsHydrated } from "@/components/useIsHydrated";
 
-import dynamic from "next/dynamic";
-
-const HeroSlider = dynamic(() => import("./HeroSlider"), {
-  ssr: false,
-  loading: () => null,
-});
+import "swiper/css";
+import "swiper/css/effect-fade";
+import "swiper/css/pagination";
 
 const slides = siteContent.home.hero.slides;
 
 export default function HeroSection() {
   const [activeIndex, setActiveIndex] = useState(0);
+  const isMounted = useIsHydrated();
 
   const activeSlide = slides[activeIndex] || slides[0];
 
@@ -25,29 +27,77 @@ export default function HeroSection() {
       id="home"
       className="relative h-[680px] min-h-[600px] w-full overflow-hidden bg-[#382C26] sm:h-[750px] lg:h-screen lg:min-h-[700px]"
     >
-      {/* Static fallback while the browser loads Swiper */}
-<div className="absolute inset-0 h-full w-full">
-  <Image
-    src={slides[0].image}
-    alt={slides[0].imageAlt}
-    fill
-    priority
-    sizes="100vw"
-    className="object-cover object-center"
-  />
+      {isMounted ? (
+        <Swiper
+          modules={[Autoplay, EffectFade, Pagination]}
+          effect="fade"
+          fadeEffect={{ crossFade: true }}
+          speed={1200}
+          loop={true}
+          autoplay={{
+            delay: 5000,
+            disableOnInteraction: false,
+            pauseOnMouseEnter: true,
+          }}
+          pagination={{
+            clickable: true,
+            el: ".hero-pagination",
+            bulletClass: "hero-bullet",
+            bulletActiveClass: "hero-bullet-active",
+          }}
+          onSlideChange={(swiper) => setActiveIndex(swiper.realIndex)}
+          className="absolute inset-0 h-full w-full"
+        >
+          {slides.map((slide, index) => (
+            <SwiperSlide key={index}>
+              <div className="relative h-full w-full overflow-hidden">
+                <motion.div
+                  className="absolute inset-0"
+                  initial={{ scale: 1.12 }}
+                  animate={{ scale: 1 }}
+                  transition={{
+                    duration: 6,
+                    ease: "linear",
+                  }}
+                >
+                  <Image
+                    src={slide.image}
+                    alt={slide.imageAlt}
+                    fill
+                    priority={index === 0}
+                    sizes="100vw"
+                    className="object-cover object-center"
+                  />
+                </motion.div>
 
-  <div className="absolute inset-0 bg-black/40" />
+                <div className="absolute inset-0 bg-black/40" />
 
-  <div className="absolute inset-0 bg-gradient-to-r from-[#252422]/80 via-[#252422]/45 to-black/20" />
+                <div className="absolute inset-0 bg-gradient-to-r from-[#252422]/80 via-[#252422]/45 to-black/20" />
 
-  <div className="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-black/10" />
-</div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-black/10" />
+              </div>
+            </SwiperSlide>
+          ))}
+        </Swiper>
+      ) : (
+        // STATIC FALLBACK DURING SERVER PRERENDER
+        <div className="absolute inset-0 h-full w-full">
+          <Image
+            src={slides[0].image}
+            alt={slides[0].imageAlt}
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover object-center"
+          />
 
-{/* Swiper loads only in the browser */}
-<HeroSlider
-  slides={slides}
-  onSlideChange={setActiveIndex}
-/>
+          <div className="absolute inset-0 bg-black/40" />
+
+          <div className="absolute inset-0 bg-gradient-to-r from-[#252422]/80 via-[#252422]/45 to-black/20" />
+
+          <div className="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-black/10" />
+        </div>
+      )}
 
       <div className="pointer-events-none absolute inset-0 z-10 mx-auto flex w-full max-w-[1600px] items-center px-6 sm:px-10 lg:px-16 xl:px-20">
         <div className="pointer-events-auto w-full max-w-[720px]">
