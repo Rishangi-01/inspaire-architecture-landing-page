@@ -70,7 +70,7 @@ export default function Footer() {
       
       <div className="pointer-events-none absolute -right-40 top-0 -z-10 h-[400px] w-[400px] rounded-full bg-[#82958b]/10 blur-[120px]" />
 
-      <div className="max-w-[1600px] px-5 sm:px-8 lg:px-12 xl:px-12">
+      <div className="max-w-[1600px] px-5 sm:px-8 lg:px-12 xl:px-12 mx-auto">
 
         
         <motion.div

@@ -21,7 +21,8 @@ export default function FAQSection() {
       id="faqs"
       className="relative w-full overflow-hidden bg-white py-8 sm:py-12 lg:py-16"
     >
-      <div className="grid grid-cols-1 lg:grid-cols-[59%_41%] px-5 sm:px-8 lg:px-12 xl:px-12">
+      <div className="max-w-[1600px] mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-[59%_41%] px-5 sm:px-8 lg:px-12 xl:px-12">
 
         {/* ================================= */}
         {/* LEFT CONTENT */}
@@ -201,12 +202,14 @@ export default function FAQSection() {
             className="object-cover object-center transition-transform duration-[1500ms] ease-out group-hover:scale-105"
           />
 
-          {/* IMAGE OVERLAY */}
+          
           <div className="absolute inset-0 bg-black/[0.03] transition-colors duration-700 group-hover:bg-black/[0.10]" />
 
         </motion.div>
 
       </div>
+      </div>
+      
     </section>
   );
 }

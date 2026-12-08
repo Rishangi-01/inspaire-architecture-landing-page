@@ -140,43 +140,6 @@ export default function TeamSection() {
                   {member.role}
                 </p>
 
-               
-                <div className="mt-6 flex items-center justify-center gap-3">
-
-               
-                  <a
-                    href={member.instagram}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`${member.name} ${team.socialAriaSuffixes.instagram}`}
-                    className="flex h-[44px] w-[44px] items-center justify-center rounded-full bg-[#f0f2ef] text-[#B69A7A] transition-all duration-500 hover:-translate-y-2 hover:bg-[#B69A7A] hover:text-white hover:shadow-lg"
-                  >
-                    <FaInstagram size={17} />
-                  </a>
-
-               
-                  <a
-                    href={member.twitter}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`${member.name} ${team.socialAriaSuffixes.twitter}`}
-                    className="flex h-[44px] w-[44px] items-center justify-center rounded-full bg-[#f0f2ef] text-[#B69A7A] transition-all duration-500 hover:-translate-y-2 hover:bg-[#B69A7A] hover:text-white hover:shadow-lg"
-                  >
-                    <FaXTwitter size={16} />
-                  </a>
-
-               
-                  <a
-                    href={member.facebook}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`${member.name} ${team.socialAriaSuffixes.facebook}`}
-                    className="flex h-[44px] w-[44px] items-center justify-center rounded-full bg-[#f0f2ef] text-[#B69A7A] transition-all duration-500 hover:-translate-y-2 hover:bg-[#B69A7A] hover:text-white hover:shadow-lg"
-                  >
-                    <FaFacebookF size={16} />
-                  </a>
-
-                </div>
               </div>
 
             </motion.div>
